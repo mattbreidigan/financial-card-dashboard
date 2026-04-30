@@ -33,7 +33,7 @@
     "@fortawesome/fontawesome-svg-core": "^6.2.0",
     "@fortawesome/free-solid-svg-icons": "^6.2.0",
     "@fortawesome/react-fontawesome": "^0.2.0",
-    "@fullstory/browser": "^1.4.9",
+    "@fullstory/browser": "^2.0.8",
     "@hookform/resolvers": "^2.9.11",
     "@missionlane/compass-ui": "^0.5.7",
     "@missionlane/js-utils": "2.4.1",
