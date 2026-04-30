@@ -76,7 +76,7 @@
     "react-scripts": "^4.0.3",
     "react-sizeme": "^2.3.6",
     "serialize-error": "^9.0.0",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "whatwg-fetch": "^2.0.3",
     "yup": "^0.32.11"
   },
