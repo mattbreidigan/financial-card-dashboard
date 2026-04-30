@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<TitleBar /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mw8 pt3 pt4-l center"
+  >
+    <h3
+      aria-level="3"
+      class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H3Component"
+      dir="auto"
+      role="heading"
+      style="color: rgb(217, 242, 232);"
+    >
+      Test 
+      <wbr />
+      <span
+        class="white"
+      >
+        Secondary text
+      </span>
+    </h3>
+  </div>
+</DocumentFragment>
+`;

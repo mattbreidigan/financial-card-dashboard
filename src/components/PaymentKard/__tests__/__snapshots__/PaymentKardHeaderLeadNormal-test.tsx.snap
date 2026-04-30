@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKardHeaderLeadNormal /> renders No Minimum Payment Due if statement balance was zero 1`] = `
+<div>
+  <div
+    data-testid="payment-kard-header-lead-normal"
+  >
+    <div
+      class="mb4"
+    >
+      <h4
+        id="min-payment-copy"
+      >
+        No minimum payment due
+      </h4>
+      <p
+        id="statement-balance-paid"
+      >
+        You paid off your last statement balance of
+        <b>
+           
+          $1.75
+           
+        </b>
+        and saved on interest charges. Nice job! 👍
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardHeaderLeadNormal /> renders statement balance paid-off notification when there is no remaining statement balance 1`] = `
+<div>
+  <div
+    data-testid="payment-kard-header-lead-normal"
+  >
+    <div
+      class="mb4"
+    >
+      <h4
+        id="min-payment-copy"
+      >
+        No minimum payment due
+      </h4>
+      <p
+        id="statement-balance-paid"
+      >
+        You paid off your last statement balance of
+        <b>
+           
+          $1.75
+           
+        </b>
+        and saved on interest charges. Nice job! 👍
+      </p>
+    </div>
+  </div>
+</div>
+`;

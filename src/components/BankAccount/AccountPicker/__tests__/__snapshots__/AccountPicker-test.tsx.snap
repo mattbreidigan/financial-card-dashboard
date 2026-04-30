@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AccountPicker /> renders with no fundingAccounts 1`] = `
+<DocumentFragment>
+  <div
+    id="account-picker"
+  >
+    <ul
+      class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+    >
+      <li
+        class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+        id="addAccount"
+        selectable="true"
+      >
+        <div
+          class="pa3 outline-0 flex items-center"
+          role="button"
+          tabindex="0"
+        >
+          <i
+            class="far fa-plus mr2 link"
+          />
+          Enter your routing and account numbers
+        </div>
+      </li>
+    </ul>
+  </div>
+</DocumentFragment>
+`;

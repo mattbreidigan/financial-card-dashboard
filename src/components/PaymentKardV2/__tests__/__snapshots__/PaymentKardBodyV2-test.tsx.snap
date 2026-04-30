@@ -1,0 +1,755 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKardBodyV2 /> Should render PaymentKardBodyV2 with Bucket 1 warning message 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="pt0 pb3-l pb3-ns ph-0"
+    >
+      <div
+        class="flex flex-wrap items-end justify-between mb4"
+      >
+        <div
+          class="flex flex-column mb1 w-70 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Past Due Balance
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(181, 11, 19); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              $20.00
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column mb1 w-30 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Due Date
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(181, 11, 19); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              Now
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column w-70 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Minimum Payment
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(18, 44, 38); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              $30.00
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column w-30 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Due Date
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(18, 44, 38); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              Jan 3
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-11wcmv1 r-borderColor-5usecl r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M506.3 417l-213.3-364c-16.33-28-57.54-28-73.98 0l-213.2 364C-10.59 444.9 9.849 480 42.74 480h426.6C502.1 480 522.6 445 506.3 417zM232 168c0-13.25 10.75-24 24-24S280 154.8 280 168v128c0 13.25-10.75 24-23.1 24S232 309.3 232 296V168zM256 416c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 401.9 273.4 416 256 416z"
+              fill="#B50B13"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Pay your past due balance to be able to use your card again. If you’re able to pay before 01/03, we won’t report your account as past due to the credit bureaus.
+             
+            <span
+              class="css-cursor-18t94o4 css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-cursor-1loqt21 r-textDecorationLine-1ddef8g"
+              data-testid="LinkComponent"
+              role="link"
+              tabindex="0"
+            >
+              Get more info
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render PaymentKardBodyV2 with Bucket 2 to 5 warning message 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="pt0 pb3-l pb3-ns ph-0"
+    >
+      <div
+        class="flex flex-wrap items-end justify-between mb4"
+      >
+        <div
+          class="flex flex-column mb1 w-70 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Past Due Balance
+          </div>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              $20.00
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column mb1 w-30 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Due Date
+          </div>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              Now
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column w-70 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Minimum Payment
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(18, 44, 38); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              $30.00
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column w-30 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Due Date
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(18, 44, 38); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              Jan 3
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-11wcmv1 r-borderColor-5usecl r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M506.3 417l-213.3-364c-16.33-28-57.54-28-73.98 0l-213.2 364C-10.59 444.9 9.849 480 42.74 480h426.6C502.1 480 522.6 445 506.3 417zM232 168c0-13.25 10.75-24 24-24S280 154.8 280 168v128c0 13.25-10.75 24-23.1 24S232 309.3 232 296V168zM256 416c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 401.9 273.4 416 256 416z"
+              fill="#B50B13"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Pay your past due balance now to be able to use your card again.
+             
+            <span
+              class="css-cursor-18t94o4 css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-cursor-1loqt21 r-textDecorationLine-1ddef8g"
+              data-testid="LinkComponent"
+              role="link"
+              tabindex="0"
+            >
+              Get more info
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render PaymentKardBodyV2 with Bucket 6 warning message 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="pt0 pb3-l pb3-ns ph-0"
+    >
+      <div
+        class="flex flex-wrap items-end justify-between mb4"
+      >
+        <div
+          class="flex flex-column mb1 w-70 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Past Due Balance
+          </div>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              $20.00
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column mb1 w-30 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Due Date
+          </div>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              Now
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column w-70 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Minimum Payment
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(18, 44, 38); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              $30.00
+            </span>
+          </div>
+        </div>
+        <div
+          class="flex flex-column w-30 w-50-ns"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="margin: 0px 0px 0px 0px;"
+          >
+            Due Date
+          </div>
+          <div
+            class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+            style="color: rgb(18, 44, 38); margin: 0px 0px 0px 0px;"
+          >
+            <span
+              class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+              data-testid="BComponent"
+            >
+              Jan 3
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-11wcmv1 r-borderColor-5usecl r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M506.3 417l-213.3-364c-16.33-28-57.54-28-73.98 0l-213.2 364C-10.59 444.9 9.849 480 42.74 480h426.6C502.1 480 522.6 445 506.3 417zM232 168c0-13.25 10.75-24 24-24S280 154.8 280 168v128c0 13.25-10.75 24-23.1 24S232 309.3 232 296V168zM256 416c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 401.9 273.4 416 256 416z"
+              fill="#B50B13"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1jd9fi6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            To prevent charging off, pay your past due balance now.
+             
+            <span
+              class="css-cursor-18t94o4 css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-cursor-1loqt21 r-textDecorationLine-1ddef8g"
+              data-testid="LinkComponent"
+              role="link"
+              tabindex="0"
+            >
+              Get more info
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render PaymentKardBodyV2 with formatted due date 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P2Component"
+      dir="auto"
+    >
+      Due 
+      Jan 3
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render current but late notifications w/ no scheduled payments 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P2Component"
+      dir="auto"
+    >
+      Due 
+      Jan 10
+    </div>
+    <div
+      class="pt3"
+    >
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-l3r8oy r-borderColor-1e8knvw r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM232 152C232 138.8 242.8 128 256 128s24 10.75 24 24v128c0 13.25-10.75 24-24 24S232 293.3 232 280V152zM256 400c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 385.9 273.4 400 256 400z"
+              fill="#8F5907"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1t7gmcr r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Your payment is late. Make a payment now to avoid becoming past due and your card being blocked.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render current but late notifications w/ scheduled payments covering amount 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P2Component"
+      dir="auto"
+    >
+      Due 
+      Jan 10
+    </div>
+    <div
+      class="pt3"
+    >
+      <a
+        class="flex link pointer blue hover-indigo"
+      >
+        <svg
+          height="16"
+          tabindex="-1"
+          viewBox="0 0 448 512"
+          width="16"
+        >
+          <path
+            d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+            fill="#005CC4"
+          />
+        </svg>
+        <div
+          class="css-view-1dbjc4n"
+          style="height: 4px; width: 4px;"
+        />
+        2 payments scheduled
+      </a>
+    </div>
+    <div
+      class="pt3"
+    >
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-l3r8oy r-borderColor-1e8knvw r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM232 152C232 138.8 242.8 128 256 128s24 10.75 24 24v128c0 13.25-10.75 24-24 24S232 293.3 232 280V152zM256 400c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 385.9 273.4 400 256 400z"
+              fill="#8F5907"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1t7gmcr r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Your payment is late, but don’t worry – your scheduled payment on Jan 11 will cover it.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render current but late notifications w/ scheduled payments covering on cycle date 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P2Component"
+      dir="auto"
+    >
+      Due 
+      Jan 10
+    </div>
+    <div
+      class="pt3"
+    >
+      <a
+        class="flex link pointer blue hover-indigo"
+      >
+        <svg
+          height="16"
+          tabindex="-1"
+          viewBox="0 0 448 512"
+          width="16"
+        >
+          <path
+            d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+            fill="#005CC4"
+          />
+        </svg>
+        <div
+          class="css-view-1dbjc4n"
+          style="height: 4px; width: 4px;"
+        />
+        3 payments scheduled
+      </a>
+    </div>
+    <div
+      class="pt3"
+    >
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-l3r8oy r-borderColor-1e8knvw r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM232 152C232 138.8 242.8 128 256 128s24 10.75 24 24v128c0 13.25-10.75 24-24 24S232 293.3 232 280V152zM256 400c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 385.9 273.4 400 256 400z"
+              fill="#8F5907"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1t7gmcr r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Your payment is late, but don’t worry – your scheduled payment on Jan 13 will cover it.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardBodyV2 /> Should render current but late notifications w/ scheduled payments not covering min due 1`] = `
+<div>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0 pb3-l pb3-ns"
+  >
+    <div
+      class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P2Component"
+      dir="auto"
+    >
+      Due 
+      Jan 10
+    </div>
+    <div
+      class="pt3"
+    >
+      <a
+        class="flex link pointer blue hover-indigo"
+      >
+        <svg
+          height="16"
+          tabindex="-1"
+          viewBox="0 0 448 512"
+          width="16"
+        >
+          <path
+            d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+            fill="#005CC4"
+          />
+        </svg>
+        <div
+          class="css-view-1dbjc4n"
+          style="height: 4px; width: 4px;"
+        />
+        2 payments scheduled
+      </a>
+    </div>
+    <div
+      class="pt3"
+    >
+      <div
+        aria-live="polite"
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-l3r8oy r-borderColor-1e8knvw r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+        role="alert"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+        >
+          <svg
+            height="16"
+            style="flex-shrink: 0; margin-right: 16px;"
+            tabindex="-1"
+            viewBox="0 0 512 512"
+            width="16"
+          >
+            <path
+              d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM232 152C232 138.8 242.8 128 256 128s24 10.75 24 24v128c0 13.25-10.75 24-24 24S232 293.3 232 280V152zM256 400c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 385.9 273.4 400 256 400z"
+              fill="#8F5907"
+            />
+          </svg>
+          <div
+            class="css-text-901oao r-color-1t7gmcr r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Your payment is late, and your scheduled payment doesn’t meet the minimum. Pay by Jan 13 to avoid becoming past due and your card being blocked.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

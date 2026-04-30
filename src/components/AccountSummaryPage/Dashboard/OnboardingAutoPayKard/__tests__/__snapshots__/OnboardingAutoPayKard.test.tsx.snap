@@ -1,0 +1,85 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<OnboardingAutoPayKard /> should render nothing when isPaymentPlanEligible is true 1`] = `<div />`;
+
+exports[`<OnboardingAutoPayKard /> should render the manage container when there is a autopay 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    role="main"
+  >
+    <div
+      class="pa5 first-child-br2 first-child-br--top"
+    >
+      <h4
+        class="mb2"
+      >
+        <i
+          class="far fa-sync mr1"
+        />
+        Auto pay is set up
+      </h4>
+      <div
+        class="light-ink lh-copy f7"
+      >
+        <p
+          class="mb4"
+        >
+          Making on-time payments just got easier.
+        </p>
+        <nextlink
+          to="../payments/manage-auto-pay"
+          trackingname="Manage auto pay"
+          trackingproperties="[object Object]"
+        >
+          Manage Autopay
+        </nextlink>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<OnboardingAutoPayKard /> should render the setup container when no autopay 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    id="set-up-auto-pay-kard"
+    role="main"
+  >
+    <div
+      class="ph5 pt5 first-child-br2 first-child-br--top bg-mint-green-20 tc pv3"
+    >
+      <img
+        alt="autopay"
+        src="AutoPayIcon.png"
+      />
+    </div>
+    <div
+      class="pa5 first-child-br2 first-child-br--top"
+    >
+      <h4
+        class="mb2"
+      >
+        Set up autopay while you wait
+      </h4>
+      <div
+        class="light-ink lh-copy f7"
+      >
+        <p
+          class="mb4"
+        >
+          Auto pay offers an easy and convenient way to ensure your monthly payments are made on time.
+        </p>
+        <nextlink
+          to="../payments/add-auto-pay"
+          trackingname="Setup Autopay"
+          trackingproperties="[object Object]"
+        >
+          Set up Autopay
+        </nextlink>
+      </div>
+    </div>
+  </div>
+</div>
+`;

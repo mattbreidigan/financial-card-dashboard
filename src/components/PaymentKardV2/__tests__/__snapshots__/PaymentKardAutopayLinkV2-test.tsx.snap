@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKardAutopayLinkV2> Autopay disabled displays 1`] = `
+<div>
+  <div
+    class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+    data-testid="LinkComponent"
+    dir="auto"
+    role="link"
+    style="text-decoration: none;"
+    tabindex="0"
+  >
+    <span
+      class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P3Component"
+    >
+      Autopay: Off
+    </span>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardAutopayLinkV2> Autopay enabled displays 1`] = `
+<div>
+  <div
+    class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+    data-testid="LinkComponent"
+    dir="auto"
+    role="link"
+    style="text-decoration: none;"
+    tabindex="0"
+  >
+    <span
+      class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P3Component"
+    >
+      Autopay: On
+    </span>
+  </div>
+</div>
+`;

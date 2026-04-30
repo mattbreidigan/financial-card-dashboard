@@ -1,0 +1,112 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Menu /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class=""
+  >
+    <ul
+      class="sans-serif box-shadow-1 absolute z-2 list ma0 pa4 pt2 mt2 bg-white right--1 right--2-l top--1"
+      style="width: 20rem;"
+    >
+      <li
+        class=""
+      >
+        <div
+          class="pointer flex pa2 pb3 pr0 relative z-3 bg-white blue hover-indigo tr fw5 justify-end f7"
+          role="button"
+        >
+          <i
+            class="fas fa-user mr1 f6 dib"
+          />
+          <div
+            class="nr2"
+          >
+            Bob
+            <span
+              class="ss-standard f9 v-base ml2"
+            >
+              ▾
+            </span>
+          </div>
+        </div>
+      </li>
+      <li
+        class="pv3 bt b--ink-10"
+      >
+        <a
+          class="ink link link pointer flex justify-between items-center blue hover-indigo"
+        >
+          Account details
+          <i
+            class="far fa-arrow-right"
+          />
+        </a>
+      </li>
+      <li
+        class="pv3 bt bb b--ink-10"
+      >
+        <a
+          class="ink link link pointer flex justify-between items-center blue hover-indigo"
+          href="https://missionlane1604676644.zendesk.com"
+          target="_blank"
+        >
+          Help Center FAQ
+          <i
+            class="far fa-arrow-right"
+          />
+        </a>
+        <ul
+          class="list mh0 pl3"
+        >
+          <li
+            class="mv3 pl1"
+          >
+            <a
+              class="ink link blue hover-indigo"
+              href="https://missionlane1604676644.zendesk.com/hc/en-us/requests"
+              target="_blank"
+            >
+              <i
+                class="far fa-envelope ml"
+              />
+               Messages
+            </a>
+          </li>
+          <li
+            class="mt3 pl1"
+          >
+            <a
+              class="ink blue hover-indigo link sans-serif"
+              href="tel:+1-855-790-8860"
+            >
+              <i
+                class="far fa-phone ml"
+              />
+               Call support: 
+              <span
+                class="blue hover-indigo"
+              >
+                855-790-8860
+              </span>
+            </a>
+          </li>
+        </ul>
+      </li>
+      <div
+        class="mt3"
+      >
+        <a
+          class="ink link blue hover-indigo pointer"
+          role="button"
+        >
+          <i
+            class="far fa-sign-out ml"
+          />
+           Sign out
+        </a>
+      </div>
+    </ul>
+  </div>
+</DocumentFragment>
+`;

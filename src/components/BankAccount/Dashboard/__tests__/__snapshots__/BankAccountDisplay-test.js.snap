@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<BankAccountDisplay /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <blockquote
+    class="pl3 bl bw2 f6 ink b--washed-ink"
+  >
+    <table
+      class="sans-serif tl react-shared__key_value_table"
+    >
+      <tbody
+        class="react-shared__key_value_table"
+      >
+        <tr
+          class="react-shared__key_value_th"
+        >
+          <th
+            class="fw6 pt2 pr3 f6 v-top"
+          >
+            Account
+          </th>
+          <td
+            class="fw5 ink-70 pt2 ink-80"
+          >
+            Test Bank
+            <br />
+            (••••1234)
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </blockquote>
+</DocumentFragment>
+`;

@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<BankAccountItem /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class="dn-ns"
+    >
+      <li
+        class="list pv3 ph2 cf:after bb b--ink-20"
+      >
+        <div
+          class="flex justify-between"
+        >
+          <div>
+            Test Bank
+          </div>
+        </div>
+        <div
+          class="flex justify-between"
+        >
+          <div
+            class="fr tr light-ink"
+          >
+            ••••1234
+          </div>
+        </div>
+        <div
+          class="flex justify-between"
+        >
+          <div
+            class="w-30"
+          >
+            <a
+              class="blue hover-indigo link delete_account"
+              href="/delete-bank-account/123"
+            >
+              Delete
+            </a>
+          </div>
+          <div
+            class="w-70 al"
+          >
+            <a
+              class="blue hover-indigo link set_default_account"
+              href="/set-default-bank-account/123"
+            >
+              Set as default
+            </a>
+          </div>
+        </div>
+      </li>
+    </div>
+    <div
+      class="db-ns dn"
+    >
+      <li
+        class="list flex-ns justify-between-ns pv3 ph2 cf:after bb b--ink-20"
+      >
+        <div
+          class="w-40"
+        >
+          Test Bank
+        </div>
+        <div
+          class="w-40 ink-70"
+        >
+          ••••1234
+        </div>
+        <div
+          class="w-10 f7"
+        >
+          <a
+            class="blue hover-indigo link delete_account"
+            href="/delete-bank-account/123"
+          >
+            Delete
+          </a>
+        </div>
+        <div
+          class="w-10 f7"
+        >
+          <a
+            class="blue hover-indigo link set_default_account"
+            href="/set-default-bank-account/123"
+          >
+            Set as default
+          </a>
+        </div>
+      </li>
+    </div>
+  </div>
+</DocumentFragment>
+`;

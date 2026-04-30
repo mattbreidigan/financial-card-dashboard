@@ -1,0 +1,72 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AddAccountBanner /> renders with error message 1`] = `
+<DocumentFragment>
+  <div
+    class="fixed center z-1 pv3 w-100 top-0 left-0 tc bg-washed-red"
+  >
+    <div
+      class="center"
+    >
+      <p
+        class="mv0 di"
+      >
+        <i
+          class="mr2 fas fa-exclamation-triangle red"
+        />
+        <button
+          class="bg-none b--none red"
+        >
+          Sorry, Plaid had trouble linking your bank account. 
+        </button>
+        <button
+          class="bg-none b--none blue hover-indigo underline pointer"
+        >
+          Try again.
+        </button>
+      </p>
+      <button
+        class="bg-none b--none fr mr3 blue pointer"
+      >
+        <i
+          class="fa fa-times"
+          data-testid="close-icon"
+        />
+      </button>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<AddAccountBanner /> renders with success message 1`] = `
+<DocumentFragment>
+  <div
+    class="fixed center z-1 pv3 w-100 top-0 left-0 tc bg-washed-green"
+  >
+    <div
+      class="center"
+    >
+      <p
+        class="mv0 di"
+      >
+        <i
+          class="mr2 fas fa-check-circle green"
+        />
+        <button
+          class="bg-none b--none green"
+        >
+          All set! You've linked your bank account through Plaid.
+        </button>
+      </p>
+      <button
+        class="bg-none b--none fr mr3 blue pointer"
+      >
+        <i
+          class="fa fa-times"
+          data-testid="close-icon"
+        />
+      </button>
+    </div>
+  </div>
+</DocumentFragment>
+`;

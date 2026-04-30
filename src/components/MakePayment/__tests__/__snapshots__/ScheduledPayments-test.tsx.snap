@@ -1,0 +1,120 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ScheduledPayments /> displays correctly 1`] = `
+<div>
+  <div>
+    <div
+      class="fw7 ink db-ns mb3 dn"
+    >
+      Scheduled Payments
+    </div>
+    <div
+      class="f6 blue hover-indigo dn-ns pointer mb3"
+    >
+      <span>
+        <i
+          aria-label="hide"
+          class="fas fa-caret-down mr2"
+          role="img"
+        />
+        Show 
+      </span>
+      scheduled payments (
+      3
+      )
+    </div>
+    <div
+      class="mb3 db-ns dn"
+    >
+      <blockquote
+        class="b--ink-10 ma0 pv3 bb bw1 bt"
+      >
+        <div
+          class="flex justify-between mb1"
+        >
+          <div
+            class="ink fw7"
+          >
+            $984.88
+          </div>
+          <div
+            class="ink fw7"
+          >
+            Tue, Oct 24, 2017
+          </div>
+        </div>
+        <div
+          class="light-ink"
+        >
+          Bank of America (••••3342)
+          <br />
+        </div>
+      </blockquote>
+      <blockquote
+        class="b--ink-10 ma0 pv3 bb bw1"
+      >
+        <div
+          class="flex justify-between mb1"
+        >
+          <div
+            class="ink fw7"
+          >
+            $984.88
+          </div>
+          <div
+            class="ink fw7"
+          >
+            Tue, Oct 24, 2017
+          </div>
+        </div>
+        <div
+          class="light-ink"
+        >
+          Bank of America (••••3342)
+          <br />
+          <div
+            class="light-ink i"
+          >
+            Pending
+          </div>
+        </div>
+      </blockquote>
+      <blockquote
+        class="b--ink-10 ma0 pv3 bb bw1"
+      >
+        <div
+          class="flex justify-between mb1"
+        >
+          <div
+            class="ink fw7"
+          >
+            $25.00
+            <i
+              class="far fa-sync ml1 green"
+            />
+          </div>
+          <div
+            class="ink fw7"
+          >
+            Sat, Sep 25, 2021
+          </div>
+        </div>
+        <div
+          class="light-ink"
+        >
+          Bank of America (••••3342)
+          <br />
+          <a
+            class="blue hover-indigo link"
+            href="/manage-auto-pay"
+          >
+            Manage Auto Pay
+          </a>
+        </div>
+      </blockquote>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<ScheduledPayments /> should not appear with no payments 1`] = `<div />`;

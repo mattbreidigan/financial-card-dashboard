@@ -1,0 +1,483 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentDate /> does not give error when minimum payment scheduled past the due date Jira Ticket: BB-1519 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="immediately"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Immediately
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer fw5"
+          id="scheduledDate"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--blue bg-white"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box bg-blue ba b--blue"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Scheduled Date
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Thursday, September 16, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+          id="select-another-date"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <i
+              class="far fa-plus mr2 link"
+            />
+            Select another date
+          </div>
+        </li>
+      </ul>
+      <div
+        class="red f7 fw7 sans-serif mt2"
+      >
+        This scheduled date is past your due date, so you’ll still need to make your minimum payment to avoid additional fees or finance charges.
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDate /> renders correctly 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="immediately"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Immediately
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+          id="select-another-date"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <i
+              class="far fa-plus mr2 link"
+            />
+            Select another date
+          </div>
+        </li>
+      </ul>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDate /> renders correctly with earliest date selected 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer fw5"
+          id="earliest"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--blue bg-white"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box bg-blue ba b--blue"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Earliest Date
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+          id="select-another-date"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <i
+              class="far fa-plus mr2 link"
+            />
+            Select another date
+          </div>
+        </li>
+      </ul>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDate /> renders correctly with immediate date selected 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer fw5"
+          id="immediately"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--blue bg-white"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box bg-blue ba b--blue"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Immediately
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+          id="select-another-date"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <i
+              class="far fa-plus mr2 link"
+            />
+            Select another date
+          </div>
+        </li>
+      </ul>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDate /> renders correctly with scheduled date selected 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="immediately"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Immediately
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer fw5"
+          id="scheduledDate"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--blue bg-white"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box bg-blue ba b--blue"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Scheduled Date
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                Saturday, September 18, 2021
+              </div>
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+          id="select-another-date"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <i
+              class="far fa-plus mr2 link"
+            />
+            Select another date
+          </div>
+        </li>
+      </ul>
+      <div
+        class="red f7 fw7 sans-serif mt2"
+      >
+        This scheduled date is past your due date, so you’ll still need to make your minimum payment to avoid additional fees or finance charges.
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,61 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<EducationKard /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+    role="main"
+  >
+    <div
+      class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+    >
+      <div
+        class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+      >
+        <i
+          class="fas fa-graduation-cap f-headline lh-title purple"
+        />
+      </div>
+    </div>
+    <div
+      class="pa5 first-child-br2 first-child-br--top"
+    >
+      <h4
+        class="mb2"
+      >
+        Boost your financial literacy
+      </h4>
+      <div
+        class="light-ink lh-copy f7"
+      >
+        <p
+          class="mb0"
+        >
+          Watch 2–4 minute videos, designed to help you improve your financial health.
+        </p>
+      </div>
+    </div>
+    <div
+      class="ph5 pb5"
+    >
+      <a
+        class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+        data-to="https://www.missionlane.com/card/education/home"
+      >
+        Start learning
+        <svg
+          height="16"
+          tabindex="-1"
+          viewBox="0 0 320 512"
+          width="16"
+        >
+          <path
+            d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+            fill="#005CC4"
+          />
+        </svg>
+      </a>
+    </div>
+  </div>
+</DocumentFragment>
+`;

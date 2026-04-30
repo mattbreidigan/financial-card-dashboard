@@ -1,0 +1,88 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AccountPickerV2 /> renders with no fundingAccounts 1`] = `
+<DocumentFragment>
+  <div
+    id="account-picker"
+  >
+    <div
+      class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+      data-testid="list-item"
+      tabindex="0"
+    >
+      <div
+        class="css-view-1dbjc4n r-alignItems-1awozwy"
+        style="flex-direction: row;"
+      >
+        <div
+          class="css-view-1dbjc4n"
+          style="padding-right: 16px;"
+        >
+          <div
+            class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+            data-testid="BubbleIcon"
+            style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-transform-10xaksk"
+            >
+              <svg
+                height="16"
+                tabindex="-1"
+                viewBox="0 0 448 512"
+                width="16"
+              >
+                <path
+                  d="M432 256C432 269.3 421.3 280 408 280h-160v160c0 13.25-10.75 24.01-24 24.01S200 453.3 200 440v-160h-160c-13.25 0-24-10.74-24-23.99C16 242.8 26.75 232 40 232h160v-160c0-13.25 10.75-23.99 24-23.99S248 58.75 248 72v160h160C421.3 232 432 242.8 432 256z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div
+          class="css-view-1dbjc4n"
+          style="flex: 1; flex-direction: row; justify-content: space-between;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; padding-right: 8px;"
+          >
+            <div
+              class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+              data-testid="P3Component"
+              dir="auto"
+              style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+            >
+              Add a Bank Account
+            </div>
+            <div
+              class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+              data-testid="P3Component"
+              dir="auto"
+              style="margin-top: 0px; margin-bottom: 0px;"
+            >
+              Connect account manually with a routing and account number
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n r-justifyContent-1777fci"
+          >
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                fill="#005CC4"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,93 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AccountDetailsCardTerms /> should have sane defaults 1`] = `
+<div>
+  <div>
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      Card terms
+    </h4>
+    <div
+      class="css-view-1dbjc4n"
+      style="height: 32px; width: 32px;"
+    />
+    <div>
+      <dl
+        class="ma0"
+      >
+        <div
+          class="flex justify-between"
+        >
+          <dt>
+            <div
+              class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+              data-testid="P3Component"
+              dir="auto"
+            >
+              <span
+                class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+                data-testid="BComponent"
+              >
+                Annual fee
+              </span>
+            </div>
+          </dt>
+          <dd>
+            <div
+              class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+              data-testid="P3Component"
+              dir="auto"
+            >
+              $25.00
+            </div>
+          </dd>
+        </div>
+        <div
+          class="css-view-1dbjc4n"
+          style="height: 24px; width: 24px;"
+        />
+        <div
+          class="flex justify-between"
+        >
+          <dt>
+            <div
+              class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+              data-testid="P3Component"
+              dir="auto"
+            >
+              <span
+                class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+                data-testid="BComponent"
+              >
+                Purchase APR
+              </span>
+            </div>
+          </dt>
+          <dd>
+            <div
+              class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+              data-testid="P3Component"
+              dir="auto"
+            >
+              5.00%
+            </div>
+          </dd>
+        </div>
+        <div
+          class="css-view-1dbjc4n"
+          style="height: 24px; width: 24px;"
+        />
+      </dl>
+    </div>
+    <div
+      class="css-view-1dbjc4n"
+      style="height: 8px; width: 8px;"
+    />
+  </div>
+</div>
+`;

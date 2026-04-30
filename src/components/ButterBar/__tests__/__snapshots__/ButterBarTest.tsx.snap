@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ButterBar /> Renders a message 1`] = `
+<div
+  class="transition-top absolute animate-top-in top-0 left-0 w-100 tc shadow-2 pv2 sans-serif fw7 bg-washed-blue indigo"
+>
+  <i
+    aria-label="hide"
+    class="fas fa-info-circle mr2"
+    role="img"
+  />
+  Test
+</div>
+`;

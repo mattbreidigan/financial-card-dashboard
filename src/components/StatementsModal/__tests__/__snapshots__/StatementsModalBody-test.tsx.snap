@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<StatementsModalBody /> should render with no statements 1`] = `
+<DocumentFragment>
+  <div
+    id="statements-modal-body"
+  >
+    <h3>
+      Statements (PDFs)
+    </h3>
+    <ul
+      class="list pa0 ma0"
+    >
+      <li
+        class="pv3 bb b--tonalBlue6"
+      >
+        You don’t have any statements available
+      </li>
+    </ul>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<StatementsModalBody /> should render with null statements 1`] = `
+<DocumentFragment>
+  <div
+    id="statements-modal-body"
+  >
+    <h3>
+      Statements (PDFs)
+    </h3>
+    <ul
+      class="list pa0 ma0"
+    >
+      <li
+        class="pv3 bb b--tonalBlue6"
+      >
+        You don’t have any statements available
+      </li>
+    </ul>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<StatementsModalBody /> should render with statements 1`] = `
+<DocumentFragment>
+  <div
+    id="statements-modal-body"
+  >
+    <h3>
+      Statements (PDFs)
+    </h3>
+    <ul
+      class="list pa0 ma0"
+    >
+      <li
+        class="pv3 bb b--ink-10 bw1"
+      >
+        <a
+          class="blue hover-indigo fw5 no-underline pointer flex justify-between link"
+          href="flim"
+          rel="noreferrer"
+          target="_blank"
+        >
+          October 2017
+          <i
+            class="far fa-arrow-to-bottom"
+          />
+        </a>
+      </li>
+      <li
+        class="pv3 bb b--ink-10 bw1"
+      >
+        <a
+          class="blue hover-indigo fw5 no-underline pointer flex justify-between link"
+          href="flam"
+          rel="noreferrer"
+          target="_blank"
+        >
+          September 2017
+          <i
+            class="far fa-arrow-to-bottom"
+          />
+        </a>
+      </li>
+    </ul>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,7 @@
+.SecureFormField {
+  width: 100%;
+}
+.SecureFormField iframe {
+  width: 100%;
+  height: 52px;
+}

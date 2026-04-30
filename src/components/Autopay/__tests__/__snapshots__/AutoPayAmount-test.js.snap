@@ -1,0 +1,312 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AutoPayAmount /> should render 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="MONTHLY_MINIMUM"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Minimum payment
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              />
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="MONTHLY_STATEMENT_BALANCE"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Statement balance
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              />
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="MONTHLY_FIXED"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Fixed amount
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                <div
+                  class=""
+                >
+                  <div
+                    class="relative"
+                  >
+                    <input
+                      class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze mt2 bg-white pl4"
+                      inputmode="decimal"
+                      name="fixedAmount"
+                      placeholder="0.00"
+                      style="background-image: url(IconDollarSignCarbon70.svg); background-repeat: no-repeat;"
+                      type="tel"
+                      value=""
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div
+        class="red f7 fw7 sans-serif mt2"
+      />
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<AutoPayAmount /> should render warning when fixed amount is chosen 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <ul
+        class="list br1 pa0 mv2 ba br2 bw1 b--ink-20"
+      >
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="MONTHLY_MINIMUM"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Minimum payment
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              />
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer"
+          id="MONTHLY_STATEMENT_BALANCE"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--ink-30"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Statement balance
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              />
+            </div>
+          </div>
+        </li>
+        <li
+          class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer fw5"
+          id="MONTHLY_FIXED"
+          selectable="true"
+        >
+          <div
+            class="pa3 outline-0 flex items-center"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="w1 h1 flex items-center flex-zero justify-center mr3"
+            >
+              <div
+                class="br-100 w-100 h-100 ba bw1 flex justify-center items-center bg-white b--blue bg-white"
+              >
+                <div
+                  class="br-100 w-50 h-50 content-box bg-blue ba b--blue"
+                />
+              </div>
+            </div>
+            <div
+              class="lh-copy"
+            >
+              <div
+                class="ink flex justify-between"
+              >
+                <div
+                  class="ink f6"
+                >
+                  Fixed amount
+                </div>
+              </div>
+              <div
+                class="f7 ink-60"
+              >
+                <div
+                  class=""
+                >
+                  <div
+                    class="relative"
+                  >
+                    <input
+                      class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze mt2 bg-white pl4"
+                      inputmode="decimal"
+                      name="fixedAmount"
+                      placeholder="0.00"
+                      style="background-image: url(IconDollarSignCarbon70.svg); background-repeat: no-repeat;"
+                      type="tel"
+                      value=""
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div
+        class="f6 bg-washed-yellow pa3 mt2 mb3 tl light-ink"
+      >
+        If your fixed payment amount  is less than your minimum payment due, we’ll round up so you can meet the minimum payment.
+      </div>
+      <div
+        class="red f7 fw7 sans-serif mt2"
+      />
+    </div>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,461 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<CardholderInformation /> Renders 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      Cardholder information
+    </h4>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Email
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        test@example.com
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Phone number
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            (804) 123 - 4567
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Address
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Street1
+             
+            Street2
+             
+            Test
+            , 
+            Ts
+             
+            123456
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mt4 bb b--ink-10 bw1"
+    />
+  </div>
+</div>
+`;
+
+exports[`<CardholderInformation /> Renders address 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      Cardholder information
+    </h4>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Email
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        test@example.com
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Phone number
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            (804) 123 - 4567
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Address
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Street1
+             
+            Street2
+             
+            Test
+            , 
+            Ts
+             
+            123456
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mt4 bb b--ink-10 bw1"
+    />
+  </div>
+</div>
+`;
+
+exports[`<CardholderInformation /> Renders email 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      Cardholder information
+    </h4>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Email
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        test@example.com
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Phone number
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            (804) 123 - 4567
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Address
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Street1
+             
+            Street2
+             
+            Test
+            , 
+            Ts
+             
+            123456
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mt4 bb b--ink-10 bw1"
+    />
+  </div>
+</div>
+`;
+
+exports[`<CardholderInformation /> Renders phone number 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      Cardholder information
+    </h4>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Email
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        test@example.com
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Phone number
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            (804) 123 - 4567
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Address
+        </span>
+      </div>
+      <div
+        class="flex justify-between items-baseline"
+      >
+        <div
+          class="address-text-container"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Street1
+             
+            Street2
+             
+            Test
+            , 
+            Ts
+             
+            123456
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mt4 bb b--ink-10 bw1"
+    />
+  </div>
+</div>
+`;

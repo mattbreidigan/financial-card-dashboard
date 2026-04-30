@@ -1,0 +1,1124 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AddAccountNumber /> Should display bad account number message on bad request 1`] = `
+<div>
+  <div
+    class="flex-auto"
+  >
+    <div
+      class="bg-white flow-header-full-width"
+    >
+      <div
+        class="ph3 ph0-l pb1 mw8 mh2 center"
+      >
+        <a
+          class="link tp-all td-1 pointer flex items-center fw5 f7 mb3"
+          href="/"
+        >
+          <div
+            class="mr3 flex items-center"
+          >
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M206.7 464.6l-183.1-191.1C18.22 267.1 16 261.1 16 256s2.219-11.97 6.688-16.59l183.1-191.1c9.152-9.594 24.34-9.906 33.9-.7187c9.625 9.125 9.938 24.37 .7187 33.91L73.24 256l168 175.4c9.219 9.5 8.906 24.78-.7187 33.91C231 474.5 215.8 474.2 206.7 464.6z"
+                fill="#005CC4"
+              />
+            </svg>
+          </div>
+          <h5
+            aria-level="5"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H5Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(0, 92, 196);"
+          >
+            Back to dashboard
+          </h5>
+        </a>
+        <h1
+          class="f3 fw6 mv2 mv3-l ink"
+        >
+          Add a checking account
+        </h1>
+      </div>
+    </div>
+    <div
+      class="mw8 center ph3 pb6 mb6 ph0-l"
+    >
+      <div
+        class="flex-l flex-column-l items-end-l w-70-l"
+      >
+        <div
+          class="bank-check mb4 bg-mint-green-20 w-50-l"
+        >
+          <div
+            class="bank-check-fade"
+          />
+          <div
+            class="bank-check-boarders"
+          >
+            <div
+              class="bank-check-bank-name sans-serif ink"
+            >
+              Your Bank
+            </div>
+            <div
+              class="bank-check-line bank-check-account-edit"
+            />
+            <div
+              class="bank-check-numbers ink-70"
+            >
+              <span
+                class="bank-check-routing ocra"
+              >
+                110000000
+              </span>
+              <span
+                class="bank-check-account-routing mh2 fs-hide ocra ink"
+              >
+                000123456789
+              </span>
+              <span
+                class="bank-check-account ocra o-0"
+              >
+                1234
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l ink"
+            for="routingNumber"
+          >
+            Routing Number
+             
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your routing number is the first 9 digits on the bottom left of your check.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze"
+                  data-testid="routingNumber"
+                  id="routingNumber"
+                  name="routingNumber"
+                  placeholder=""
+                  type="number"
+                  value="110000000"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l mv4"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l"
+            for="accountNumber"
+          >
+            <span
+              class="pr2"
+            >
+              Checking account number
+            </span>
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your checking account number is not the same as a debit card number. Find it on the bottom of your check or ask your bank for it.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="accountNumber"
+                  id="accountNumber"
+                  name="accountNumber"
+                  placeholder=""
+                  type="number"
+                  value="000123456789"
+                />
+              </div>
+            </div>
+            <div
+              class="sans-serif f6 ink-70 mt2"
+            >
+              We can't accept savings accounts, prepaid cards or debit cards.
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box mv2 w-50-l tr-l"
+            for="confirmAccountNumber"
+          >
+            Re-enter account number
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="confirmAccountNumber"
+                  id="confirmAccountNumber"
+                  name="confirmAccountNumber"
+                  placeholder=""
+                  type="number"
+                  value="000123456789"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex justify-end-l w-50-l mt4"
+        >
+          <div
+            class="checkbox-wrapper mr3 pa3 br2 bg-white b--ink-30 ba"
+          >
+            <div
+              class="input-reset checkbox relative w1 h1 br2 b--ink-20 bw1"
+            >
+              <input
+                checked=""
+                class="o-0 absolute z-1 pointer w1 h1 b--ink-20"
+                id="isDefault"
+                name="isDefault"
+                type="checkbox"
+              />
+              <i
+                class="fas fa-check f9 border-box lh-solid db bg-white white ba bw1 b--ink-30 pointer absolute checkbox-checkmark tc w1 h1 br1"
+                role="img"
+              />
+            </div>
+          </div>
+          <label
+            class="sans-serif ink-70 lh-copy"
+            for="isDefault"
+          >
+            Set this bank account as my default payment account.
+          </label>
+        </div>
+        <div
+          class="flex-l justify-end-l items-baseline-l mt4 mt2-l"
+        >
+          <button
+            class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo w-100 ph4 pv2 w-auto-l ph3-l order-1-l"
+            type="submit"
+          >
+            Submit
+          </button>
+          <a
+            class="green db center mt3 mt0-l w-100 w-auto-l pa3 tc order-0-l text-button blue hover-indigo tp-all td-1 pointer"
+            href="/"
+          >
+            Cancel
+          </a>
+        </div>
+        <div
+          style="width: 40%;"
+        />
+      </div>
+      <div
+        class="db tl f6 ink bg-white bg-washed-red b--red red white pv3 ph3 br1 sans-serif mt2"
+      >
+        <ul
+          class="list pa0 ma0"
+        >
+          <li>
+            There’s an error with your bank account number. Please double-check it and try again. If you need help, call the number on the back of your card from 9am to 8pm ET.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<AddAccountNumber /> Should display funding account already exists message on already exists conflict 1`] = `
+<div>
+  <div
+    class="flex-auto"
+  >
+    <div
+      class="bg-white flow-header-full-width"
+    >
+      <div
+        class="ph3 ph0-l pb1 mw8 mh2 center"
+      >
+        <a
+          class="link tp-all td-1 pointer flex items-center fw5 f7 mb3"
+          href="/"
+        >
+          <div
+            class="mr3 flex items-center"
+          >
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M206.7 464.6l-183.1-191.1C18.22 267.1 16 261.1 16 256s2.219-11.97 6.688-16.59l183.1-191.1c9.152-9.594 24.34-9.906 33.9-.7187c9.625 9.125 9.938 24.37 .7187 33.91L73.24 256l168 175.4c9.219 9.5 8.906 24.78-.7187 33.91C231 474.5 215.8 474.2 206.7 464.6z"
+                fill="#005CC4"
+              />
+            </svg>
+          </div>
+          <h5
+            aria-level="5"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H5Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(0, 92, 196);"
+          >
+            Back to dashboard
+          </h5>
+        </a>
+        <h1
+          class="f3 fw6 mv2 mv3-l ink"
+        >
+          Add a checking account
+        </h1>
+      </div>
+    </div>
+    <div
+      class="mw8 center ph3 pb6 mb6 ph0-l"
+    >
+      <div
+        class="flex-l flex-column-l items-end-l w-70-l"
+      >
+        <div
+          class="bank-check mb4 bg-mint-green-20 w-50-l"
+        >
+          <div
+            class="bank-check-fade"
+          />
+          <div
+            class="bank-check-boarders"
+          >
+            <div
+              class="bank-check-bank-name sans-serif ink"
+            >
+              Your Bank
+            </div>
+            <div
+              class="bank-check-line bank-check-account-edit"
+            />
+            <div
+              class="bank-check-numbers ink-70"
+            >
+              <span
+                class="bank-check-routing ocra"
+              >
+                110000000
+              </span>
+              <span
+                class="bank-check-account-routing mh2 fs-hide ocra ink"
+              >
+                000123456789
+              </span>
+              <span
+                class="bank-check-account ocra o-0"
+              >
+                1234
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l ink"
+            for="routingNumber"
+          >
+            Routing Number
+             
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your routing number is the first 9 digits on the bottom left of your check.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze"
+                  data-testid="routingNumber"
+                  id="routingNumber"
+                  name="routingNumber"
+                  placeholder=""
+                  type="number"
+                  value="110000000"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l mv4"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l"
+            for="accountNumber"
+          >
+            <span
+              class="pr2"
+            >
+              Checking account number
+            </span>
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your checking account number is not the same as a debit card number. Find it on the bottom of your check or ask your bank for it.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="accountNumber"
+                  id="accountNumber"
+                  name="accountNumber"
+                  placeholder=""
+                  type="number"
+                  value="000123456789"
+                />
+              </div>
+            </div>
+            <div
+              class="sans-serif f6 ink-70 mt2"
+            >
+              We can't accept savings accounts, prepaid cards or debit cards.
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box mv2 w-50-l tr-l"
+            for="confirmAccountNumber"
+          >
+            Re-enter account number
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="confirmAccountNumber"
+                  id="confirmAccountNumber"
+                  name="confirmAccountNumber"
+                  placeholder=""
+                  type="number"
+                  value="000123456789"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex justify-end-l w-50-l mt4"
+        >
+          <div
+            class="checkbox-wrapper mr3 pa3 br2 bg-white b--ink-30 ba"
+          >
+            <div
+              class="input-reset checkbox relative w1 h1 br2 b--ink-20 bw1"
+            >
+              <input
+                checked=""
+                class="o-0 absolute z-1 pointer w1 h1 b--ink-20"
+                id="isDefault"
+                name="isDefault"
+                type="checkbox"
+              />
+              <i
+                class="fas fa-check f9 border-box lh-solid db bg-white white ba bw1 b--ink-30 pointer absolute checkbox-checkmark tc w1 h1 br1"
+                role="img"
+              />
+            </div>
+          </div>
+          <label
+            class="sans-serif ink-70 lh-copy"
+            for="isDefault"
+          >
+            Set this bank account as my default payment account.
+          </label>
+        </div>
+        <div
+          class="flex-l justify-end-l items-baseline-l mt4 mt2-l"
+        >
+          <button
+            class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo w-100 ph4 pv2 w-auto-l ph3-l order-1-l"
+            type="submit"
+          >
+            Submit
+          </button>
+          <a
+            class="green db center mt3 mt0-l w-100 w-auto-l pa3 tc order-0-l text-button blue hover-indigo tp-all td-1 pointer"
+            href="/"
+          >
+            Cancel
+          </a>
+        </div>
+        <div
+          style="width: 40%;"
+        />
+      </div>
+      <div
+        class="db tl f6 ink bg-white bg-washed-red b--red red white pv3 ph3 br1 sans-serif mt2"
+      >
+        <ul
+          class="list pa0 ma0"
+        >
+          <li>
+            You've already added this bank account. You can use this account or connect a new one.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<AddAccountNumber /> Should display funding account max allowed shared funding accounts message on max shared conflict 1`] = `
+<div>
+  <div
+    class="flex-auto"
+  >
+    <div
+      class="bg-white flow-header-full-width"
+    >
+      <div
+        class="ph3 ph0-l pb1 mw8 mh2 center"
+      >
+        <a
+          class="link tp-all td-1 pointer flex items-center fw5 f7 mb3"
+          href="/"
+        >
+          <div
+            class="mr3 flex items-center"
+          >
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M206.7 464.6l-183.1-191.1C18.22 267.1 16 261.1 16 256s2.219-11.97 6.688-16.59l183.1-191.1c9.152-9.594 24.34-9.906 33.9-.7187c9.625 9.125 9.938 24.37 .7187 33.91L73.24 256l168 175.4c9.219 9.5 8.906 24.78-.7187 33.91C231 474.5 215.8 474.2 206.7 464.6z"
+                fill="#005CC4"
+              />
+            </svg>
+          </div>
+          <h5
+            aria-level="5"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H5Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(0, 92, 196);"
+          >
+            Back to dashboard
+          </h5>
+        </a>
+        <h1
+          class="f3 fw6 mv2 mv3-l ink"
+        >
+          Add a checking account
+        </h1>
+      </div>
+    </div>
+    <div
+      class="mw8 center ph3 pb6 mb6 ph0-l"
+    >
+      <div
+        class="flex-l flex-column-l items-end-l w-70-l"
+      >
+        <div
+          class="bank-check mb4 bg-mint-green-20 w-50-l"
+        >
+          <div
+            class="bank-check-fade"
+          />
+          <div
+            class="bank-check-boarders"
+          >
+            <div
+              class="bank-check-bank-name sans-serif ink"
+            >
+              Your Bank
+            </div>
+            <div
+              class="bank-check-line bank-check-account-edit"
+            />
+            <div
+              class="bank-check-numbers ink-70"
+            >
+              <span
+                class="bank-check-routing ocra"
+              >
+                110000000
+              </span>
+              <span
+                class="bank-check-account-routing mh2 fs-hide ocra ink"
+              >
+                000123456789
+              </span>
+              <span
+                class="bank-check-account ocra o-0"
+              >
+                1234
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l ink"
+            for="routingNumber"
+          >
+            Routing Number
+             
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your routing number is the first 9 digits on the bottom left of your check.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze"
+                  data-testid="routingNumber"
+                  id="routingNumber"
+                  name="routingNumber"
+                  placeholder=""
+                  type="number"
+                  value="110000000"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l mv4"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l"
+            for="accountNumber"
+          >
+            <span
+              class="pr2"
+            >
+              Checking account number
+            </span>
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your checking account number is not the same as a debit card number. Find it on the bottom of your check or ask your bank for it.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="accountNumber"
+                  id="accountNumber"
+                  name="accountNumber"
+                  placeholder=""
+                  type="number"
+                  value="000123456789"
+                />
+              </div>
+            </div>
+            <div
+              class="sans-serif f6 ink-70 mt2"
+            >
+              We can't accept savings accounts, prepaid cards or debit cards.
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box mv2 w-50-l tr-l"
+            for="confirmAccountNumber"
+          >
+            Re-enter account number
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="confirmAccountNumber"
+                  id="confirmAccountNumber"
+                  name="confirmAccountNumber"
+                  placeholder=""
+                  type="number"
+                  value="000123456789"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex justify-end-l w-50-l mt4"
+        >
+          <div
+            class="checkbox-wrapper mr3 pa3 br2 bg-white b--ink-30 ba"
+          >
+            <div
+              class="input-reset checkbox relative w1 h1 br2 b--ink-20 bw1"
+            >
+              <input
+                checked=""
+                class="o-0 absolute z-1 pointer w1 h1 b--ink-20"
+                id="isDefault"
+                name="isDefault"
+                type="checkbox"
+              />
+              <i
+                class="fas fa-check f9 border-box lh-solid db bg-white white ba bw1 b--ink-30 pointer absolute checkbox-checkmark tc w1 h1 br1"
+                role="img"
+              />
+            </div>
+          </div>
+          <label
+            class="sans-serif ink-70 lh-copy"
+            for="isDefault"
+          >
+            Set this bank account as my default payment account.
+          </label>
+        </div>
+        <div
+          class="flex-l justify-end-l items-baseline-l mt4 mt2-l"
+        >
+          <button
+            class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo w-100 ph4 pv2 w-auto-l ph3-l order-1-l"
+            type="submit"
+          >
+            Submit
+          </button>
+          <a
+            class="green db center mt3 mt0-l w-100 w-auto-l pa3 tc order-0-l text-button blue hover-indigo tp-all td-1 pointer"
+            href="/"
+          >
+            Cancel
+          </a>
+        </div>
+        <div
+          style="width: 40%;"
+        />
+      </div>
+      <div
+        class="db tl f6 ink bg-white bg-washed-red b--red red white pv3 ph3 br1 sans-serif mt2"
+      >
+        <ul
+          class="list pa0 ma0"
+        >
+          <li>
+            It looks like this bank account is already linked to a Mission Lane account. Please add a different one. If you need help, call the number on the back of your card from 9am to 8pm ET.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<AddAccountNumber /> should have sane defaults 1`] = `
+<div>
+  <div
+    class="flex-auto"
+  >
+    <div
+      class="bg-white flow-header-full-width"
+    >
+      <div
+        class="ph3 ph0-l pb1 mw8 mh2 center"
+      >
+        <a
+          class="link tp-all td-1 pointer flex items-center fw5 f7 mb3"
+          href="/"
+        >
+          <div
+            class="mr3 flex items-center"
+          >
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M206.7 464.6l-183.1-191.1C18.22 267.1 16 261.1 16 256s2.219-11.97 6.688-16.59l183.1-191.1c9.152-9.594 24.34-9.906 33.9-.7187c9.625 9.125 9.938 24.37 .7187 33.91L73.24 256l168 175.4c9.219 9.5 8.906 24.78-.7187 33.91C231 474.5 215.8 474.2 206.7 464.6z"
+                fill="#005CC4"
+              />
+            </svg>
+          </div>
+          <h5
+            aria-level="5"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H5Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(0, 92, 196);"
+          >
+            Back to dashboard
+          </h5>
+        </a>
+        <h1
+          class="f3 fw6 mv2 mv3-l ink"
+        >
+          Add a checking account
+        </h1>
+      </div>
+    </div>
+    <div
+      class="mw8 center ph3 pb6 mb6 ph0-l"
+    >
+      <div
+        class="flex-l flex-column-l items-end-l w-70-l"
+      >
+        <div
+          class="bank-check mb4 bg-mint-green-20 w-50-l"
+        >
+          <div
+            class="bank-check-fade"
+          />
+          <div
+            class="bank-check-boarders"
+          >
+            <div
+              class="bank-check-bank-name sans-serif ink"
+            >
+              Your Bank
+            </div>
+            <div
+              class="bank-check-line bank-check-account-edit"
+            />
+            <div
+              class="bank-check-numbers ink-70"
+            >
+              <span
+                class="bank-check-routing ocra"
+              >
+                000000000
+              </span>
+              <span
+                class="bank-check-account-routing mh2 fs-hide ocra ink"
+              />
+              <span
+                class="bank-check-account ocra"
+              >
+                1234
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l ink"
+            for="routingNumber"
+          >
+            Routing Number
+             
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your routing number is the first 9 digits on the bottom left of your check.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze"
+                  data-testid="routingNumber"
+                  id="routingNumber"
+                  name="routingNumber"
+                  placeholder=""
+                  type="number"
+                  value=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l mv4"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box w-50-l mv2 tr-l"
+            for="accountNumber"
+          >
+            <span
+              class="pr2"
+            >
+              Checking account number
+            </span>
+            <div
+              class="tl relative dib hide-child pointer"
+            >
+              <div
+                class="mh4 w5 left--7 bottom-2 pointer-none white bg-ink z-2 box-shadow-1 br2 pa3 lh-copy f7 child absolute sans-serif"
+              >
+                Your checking account number is not the same as a debit card number. Find it on the bottom of your check or ask your bank for it.
+              </div>
+              <i
+                class="f7 fas fa-info-circle blue hover-indigo"
+              />
+            </div>
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="accountNumber"
+                  id="accountNumber"
+                  name="accountNumber"
+                  placeholder=""
+                  type="number"
+                  value=""
+                />
+              </div>
+            </div>
+            <div
+              class="sans-serif f6 ink-70 mt2"
+            >
+              We can't accept savings accounts, prepaid cards or debit cards.
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex-l justify-end-l w-100-l"
+        >
+          <label
+            class="sans-serif db mb1 f7 fw7 ink pr3 border-box mv2 w-50-l tr-l"
+            for="confirmAccountNumber"
+          >
+            Re-enter account number
+          </label>
+          <div
+            class="w-50-l"
+          >
+            <div
+              class=""
+            >
+              <div
+                class="relative"
+              >
+                <input
+                  class="input-reset ba bw1 pa3 db w-100 sans-serif br2 tracked outline-0 b--ink-20 focus-b--blue bg-washed-haze fs-hide"
+                  data-testid="confirmAccountNumber"
+                  id="confirmAccountNumber"
+                  name="confirmAccountNumber"
+                  placeholder=""
+                  type="number"
+                  value=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex justify-end-l w-50-l mt4"
+        >
+          <div
+            class="checkbox-wrapper mr3 pa3 br2 bg-white b--ink-30 ba"
+          >
+            <div
+              class="input-reset checkbox relative w1 h1 br2 b--ink-20 bw1"
+            >
+              <input
+                checked=""
+                class="o-0 absolute z-1 pointer w1 h1 b--ink-20"
+                id="isDefault"
+                name="isDefault"
+                type="checkbox"
+              />
+              <i
+                class="fas fa-check f9 border-box lh-solid db bg-white white ba bw1 b--ink-30 pointer absolute checkbox-checkmark tc w1 h1 br1"
+                role="img"
+              />
+            </div>
+          </div>
+          <label
+            class="sans-serif ink-70 lh-copy"
+            for="isDefault"
+          >
+            Set this bank account as my default payment account.
+          </label>
+        </div>
+        <div
+          class="flex-l justify-end-l items-baseline-l mt4 mt2-l"
+        >
+          <button
+            class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo w-100 ph4 pv2 w-auto-l ph3-l order-1-l"
+            type="submit"
+          >
+            Submit
+          </button>
+          <a
+            class="green db center mt3 mt0-l w-100 w-auto-l pa3 tc order-0-l text-button blue hover-indigo tp-all td-1 pointer"
+            href="/"
+          >
+            Cancel
+          </a>
+        </div>
+        <div
+          style="width: 40%;"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

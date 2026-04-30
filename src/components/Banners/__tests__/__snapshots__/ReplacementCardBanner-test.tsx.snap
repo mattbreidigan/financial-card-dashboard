@@ -1,0 +1,116 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ReplacementCardBanner /> modal is opened when clicking the content 1`] = `
+<div>
+  <div
+    class="tc pv2"
+  >
+    <div
+      class="tc pv3 bg-white sans-serif"
+    >
+      <div>
+        <a
+          class="ink link pointer ml1 di mt1 mt0-ns signpost-green sans-serif fw5"
+          role="button"
+        >
+          We couldn't deliver your card
+          <i
+            class="far fa-arrow-right v-mid pl1 signpost-green"
+          />
+        </a>
+      </div>
+      <div />
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<ReplacementCardBanner /> should not render if account is marked for fraud 1`] = `<div />`;
+
+exports[`<ReplacementCardBanner /> should render if delayed 1`] = `
+<div>
+  <div
+    class="tc pv3 bg-white sans-serif"
+  >
+    <div>
+      <a
+        class="ink link pointer ml1 di mt1 mt0-ns green sans-serif fw5"
+        role="button"
+      >
+        Activate your new card
+        <i
+          class="far fa-arrow-right v-mid pl1 green"
+        />
+      </a>
+    </div>
+    <div />
+  </div>
+</div>
+`;
+
+exports[`<ReplacementCardBanner /> should render if mailed 1`] = `
+<div>
+  <div
+    class="tc pv3 bg-white sans-serif"
+  >
+    <div>
+      <a
+        class="ink link pointer ml1 di mt1 mt0-ns green sans-serif fw5"
+        role="button"
+      >
+        Activate your new card
+        <i
+          class="far fa-arrow-right v-mid pl1 green"
+        />
+      </a>
+    </div>
+    <div />
+  </div>
+</div>
+`;
+
+exports[`<ReplacementCardBanner /> should render if pre-mailed 1`] = `
+<div>
+  <div
+    class="tc pv3 bg-white sans-serif"
+  >
+    <div>
+      <a
+        class="ink link pointer ml1 di mt1 mt0-ns green sans-serif fw5"
+        role="button"
+      >
+        Activate your new card
+        <i
+          class="far fa-arrow-right v-mid pl1 green"
+        />
+      </a>
+    </div>
+    <div />
+  </div>
+</div>
+`;
+
+exports[`<ReplacementCardBanner /> should render if returned 1`] = `
+<div>
+  <div
+    class="tc pv3 bg-white sans-serif"
+  >
+    <div>
+      <a
+        class="ink link pointer ml1 di mt1 mt0-ns green sans-serif fw5"
+        role="button"
+      >
+        We couldn't deliver your card
+        <i
+          class="far fa-arrow-right v-mid pl1 green"
+        />
+      </a>
+    </div>
+    <div />
+  </div>
+</div>
+`;
+
+exports[`<ReplacementCardBanner /> should render nothing if activated 1`] = `<div />`;
+
+exports[`<ReplacementCardBanner /> should render nothing with no issuanceState 1`] = `<div />`;

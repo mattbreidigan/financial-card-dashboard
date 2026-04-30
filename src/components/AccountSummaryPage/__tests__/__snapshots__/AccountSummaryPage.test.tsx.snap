@@ -1,0 +1,444 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AccountSummaryPage /> should render the CardActivationFraudDashboard 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Good afternoon,
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              Spencer
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  CardActivationFraudDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the CardDelayedDashboard 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Good afternoon,
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              Spencer
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  CardDelayedDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the CardMailedDashboard 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Good afternoon,
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              Spencer
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  CardMailedDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the DefaultDashboard when Activated 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Good afternoon,
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              Spencer
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  DefaultDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the DeliveryFailedDashboard 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Good afternoon,
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              Spencer
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  DeliveryFailedDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the PreCardMailedDashboard 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Congratulations!
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              You're done.
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  PreCardMailedDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the default dashboard when reissued 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+        <div
+          class="mw8 pt3 pt4-l center"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+            style="color: rgb(217, 242, 232);"
+          >
+            Good afternoon,
+             
+            <wbr />
+            <span
+              class="white"
+            >
+              Spencer
+            </span>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </header>
+  DefaultDashboard
+</div>
+`;
+
+exports[`<AccountSummaryPage /> should render the loading page 1`] = `
+<div>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+      </div>
+    </div>
+  </header>
+  <div
+    class="pa6 tc"
+  >
+    <div
+      class="ink sans-serif fw4"
+    >
+      Loading...
+    </div>
+  </div>
+</div>
+`;

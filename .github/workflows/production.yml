@@ -1,0 +1,60 @@
+name: Deploy to Production
+
+on:
+  release:
+    types: published
+
+env:
+  CLOUDFLARE_PAGES_PROJECT: card-dashboard-prod
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      contents: read
+      deployments: write
+    name: Deploy to Production
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+      - name: Install Node
+        uses: actions/setup-node@v3
+        with:
+          node-version: 16
+      - name: Configure Registries
+        run: |
+          npm config set @missionlane:registry 'https://artifactory.pennywise.cc/artifactory/api/npm/npm/'
+          npm config set @fortawesome:registry 'https://npm.fontawesome.com/'
+          npm config set '//npm.fontawesome.com/:_authToken' "${{ secrets.FONT_AWESOME_AUTH_TOKEN }}"
+          npm config set '//artifactory.pennywise.cc/artifactory/api/npm/npm/:_authToken' "${{ secrets.NPM_AUTH_TOKEN }}"
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+      - name: Run unit tests
+        run: npm run test
+      - name: Build code for production
+        run: npm run build
+        env:
+          CI: false # Allows warnings during build
+      # moving the source maps so they're not deployed to cf but we can still upload them to bugsnag
+      - name: Relocate Source Maps
+        run: |
+          mkdir sourcemaps
+          mv -f build/static/js/*.map sourcemaps
+          cp  build/static/js/*.js sourcemaps
+      - name: Publish to Cloudflare Pages Project ${{ env.CLOUDFLARE_PAGES_PROJECT }}
+        uses: cloudflare/pages-action@1
+        with:
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          directory: build
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          projectName: ${{ env.CLOUDFLARE_PAGES_PROJECT }}
+      - name: Upload source maps to bugsnag
+        continue-on-error: true
+        run: node ./node_modules/.bin/bugsnag-source-maps upload-browser
+          --api-key ${{ secrets.BUGSNAG_CARD_DASHBOARD_NOTIFIER_API_KEY }}
+          --app-version ${{ github.ref_name }}
+          --base-url https://dashboard.missionlane.com/static/js/
+          --directory sourcemaps
+          --overwrite

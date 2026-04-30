@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<TransactionList /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class=""
+  >
+    <p
+      class="ink mt0 mb4"
+    >
+      No activity yet.
+    </p>
+  </div>
+</DocumentFragment>
+`;

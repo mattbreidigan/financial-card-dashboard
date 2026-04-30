@@ -1,0 +1,1046 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentDateV2 /> does not give error when minimum payment scheduled past the due date Jira Ticket: BB-1519 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Immediately
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1ydxqyh r-borderRadius-1xfd6ze r-borderWidth-d045u9 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-1oqcu8e r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Scheduled Date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Thursday, September 16, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Select another date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="red f7 fw7 sans-serif mt2"
+      >
+        This scheduled date is past your due date, so you’ll still need to make your minimum payment to avoid additional fees or finance charges.
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDateV2 /> renders correctly 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n"
+          style="align-items: center; flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Immediately
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Select another date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDateV2 /> renders correctly with earliest date selected 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <div
+        class="css-view-1dbjc4n r-borderColor-1ydxqyh r-borderRadius-1xfd6ze r-borderWidth-d045u9 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-1oqcu8e r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Earliest Date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Select another date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDateV2 /> renders correctly with immediate date selected 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <div
+        class="css-view-1dbjc4n r-borderColor-1ydxqyh r-borderRadius-1xfd6ze r-borderWidth-d045u9 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-1oqcu8e r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Immediately
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Select another date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentDateV2 /> renders correctly with scheduled date selected 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class=""
+    >
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Immediately
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Tuesday, September 14, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1ydxqyh r-borderRadius-1xfd6ze r-borderWidth-d045u9 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-1oqcu8e r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#007459"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(18, 44, 38); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Scheduled Date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              >
+                Saturday, September 18, 2021
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+        data-testid="list-item"
+        tabindex="0"
+      >
+        <div
+          class="css-view-1dbjc4n r-alignItems-1awozwy"
+          style="flex-direction: row;"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            style="padding-right: 16px;"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+              data-testid="BubbleIcon"
+              style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-transform-10xaksk"
+              >
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 448 512"
+                  width="16"
+                >
+                  <path
+                    d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div
+            class="css-view-1dbjc4n"
+            style="flex: 1; flex-direction: row; justify-content: space-between;"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="flex: 1; padding-right: 8px;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+              >
+                Select another date
+              </div>
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+            <div
+              class="css-view-1dbjc4n"
+              style="align-items: flex-end;"
+            >
+              <div
+                class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="color: rgb(0, 92, 196); margin-top: 0px; margin-bottom: 0px;"
+              />
+              <div
+                class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                data-testid="P3Component"
+                dir="auto"
+                style="margin-top: 0px; margin-bottom: 0px;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="red f7 fw7 sans-serif mt2"
+      >
+        This scheduled date is past your due date, so you’ll still need to make your minimum payment to avoid additional fees or finance charges.
+      </div>
+    </div>
+    <p
+      class="db ink-50 mv2 sans-serif"
+    >
+      Payments received after 5:59 p.m. ET will be credited as of the next day.
+    </p>
+    <div />
+  </div>
+</DocumentFragment>
+`;

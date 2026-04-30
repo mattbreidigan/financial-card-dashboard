@@ -1,0 +1,7 @@
+name = "card-dashboard-staging"
+main = "cloudflare-worker.js"
+compatibility_date = "2022-09-26"
+
+routes = [    
+  { pattern = "dashboard.missionlane-staging.com/*", zone_id = "f0e8366440871a9ab80e587eb049d388" },
+]

@@ -1,0 +1,30 @@
+diff --git a/node_modules/@okta/okta-react/bundles/okta-react.cjs.js b/node_modules/@okta/okta-react/bundles/okta-react.cjs.js
+index f19879b..538742d 100644
+--- a/node_modules/@okta/okta-react/bundles/okta-react.cjs.js
++++ b/node_modules/@okta/okta-react/bundles/okta-react.cjs.js
+@@ -272,7 +272,9 @@ var SecureRoute = function SecureRoute(_ref) {
+               case 2:
+                 pendingLogin.current = true;
+                 originalUri = oktaAuthJs.toRelativeUrl(window.location.href, window.location.origin);
+-                oktaAuth.setOriginalUri(originalUri);
++                try {
++                  oktaAuth.setOriginalUri(originalUri);
++                } catch {}
+                 onAuthRequiredFn = onAuthRequired || _onAuthRequired;
+ 
+                 if (!onAuthRequiredFn) {
+diff --git a/node_modules/@okta/okta-react/bundles/okta-react.esm.js b/node_modules/@okta/okta-react/bundles/okta-react.esm.js
+index be83a50..988ba1c 100644
+--- a/node_modules/@okta/okta-react/bundles/okta-react.esm.js
++++ b/node_modules/@okta/okta-react/bundles/okta-react.esm.js
+@@ -239,7 +239,9 @@ var SecureRoute = function SecureRoute(_ref) {
+               case 2:
+                 pendingLogin.current = true;
+                 originalUri = toRelativeUrl(window.location.href, window.location.origin);
+-                oktaAuth.setOriginalUri(originalUri);
++                try {
++                  oktaAuth.setOriginalUri(originalUri);
++                } catch {}
+                 onAuthRequiredFn = onAuthRequired || _onAuthRequired;
+ 
+                 if (!onAuthRequiredFn) {

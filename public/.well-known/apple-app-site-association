@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps":[],
+      "details": [
+           {
+             "appIDs": [ "LX84G8CXJ4.com.lendup.ArrowCard" ],
+             "paths": ["/my-profile/*", "/update-income", "/funding-account-validation", "/oauth.html"]
+           }
+       ]
+   }
+}

@@ -1,0 +1,471 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<FinancialInformation /> does not render the EditLink if not eligible for income update 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="flex justify-between items-center"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Annual income
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per year
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Monthly rent or mortgage payment
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $100,000.00 per month
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<FinancialInformation /> does not render the EditLink if showUpdateIncome flag is off 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="flex justify-between items-center"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Annual income
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per year
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Monthly rent or mortgage payment
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $100,000.00 per month
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<FinancialInformation /> renders Annual income label and value 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="flex justify-between items-center"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Annual income
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $5,000,000.00 per year
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Monthly rent or mortgage payment
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per month
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<FinancialInformation /> renders Monthly living label and value 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="flex justify-between items-center"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Annual income
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per year
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Monthly rent or mortgage payment
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $100,000.00 per month
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<FinancialInformation /> renders financial information header 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="flex justify-between items-center"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Annual income
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per year
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Monthly rent or mortgage payment
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per month
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<FinancialInformation /> renders the EditLink if eligible for income update 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="flex justify-between items-center"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+      Link
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Annual income
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $0.00 per year
+      </div>
+    </div>
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+        style="margin-bottom: 0px;"
+      >
+        <span
+          class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+          data-testid="BComponent"
+        >
+          Monthly rent or mortgage payment
+        </span>
+      </div>
+      <div
+        class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+        data-testid="P3Component"
+        dir="auto"
+      >
+        $100,000.00 per month
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<FinancialInformation /> throws a partial error warning if apollo fails to get financialInfo 1`] = `
+<div>
+  <div>
+    <div
+      class="mb5"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Financial information
+      </h4>
+    </div>
+    <div
+      aria-live="polite"
+      class="css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-l3r8oy r-borderColor-1e8knvw r-borderLeftWidth-1dxsmud r-borderRadius-1xfd6ze r-flexDirection-18u37iz r-justifyContent-1wtj0ep r-padding-nsbfu8"
+      role="alert"
+    >
+      <div
+        class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz r-flexGrow-16y2uox r-flexShrink-1wbh5a2 r-justifyContent-1h0z5md"
+      >
+        <svg
+          height="16"
+          style="flex-shrink: 0; margin-right: 16px;"
+          tabindex="-1"
+          viewBox="0 0 512 512"
+          width="16"
+        >
+          <path
+            d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM232 152C232 138.8 242.8 128 256 128s24 10.75 24 24v128c0 13.25-10.75 24-24 24S232 293.3 232 280V152zM256 400c-17.36 0-31.44-14.08-31.44-31.44c0-17.36 14.07-31.44 31.44-31.44s31.44 14.08 31.44 31.44C287.4 385.9 273.4 400 256 400z"
+            fill="#8F5907"
+          />
+        </svg>
+        <div
+          class="css-text-901oao r-color-1t7gmcr r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-r0h9e2 r-paddingRight-i023vh"
+          data-testid="P3Component"
+          dir="auto"
+        >
+          Sorry, we're having trouble loading your financial information right now. Please try again later.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

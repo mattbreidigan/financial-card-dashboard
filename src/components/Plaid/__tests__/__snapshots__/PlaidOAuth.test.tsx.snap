@@ -1,0 +1,81 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PlaidOAuth /> renders loading message 1`] = `
+<DocumentFragment>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-omc59b r-letterSpacing-1mbx5b r-lineHeight-bhdy8w"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+      </div>
+    </div>
+  </header>
+  <div
+    class="pa6 tc"
+  >
+    <div
+      class="ink sans-serif fw4"
+    >
+      <span
+        data-testid="loading"
+      >
+        <div
+          aria-valuemax="1"
+          aria-valuemin="0"
+          class="css-view-1dbjc4n r-alignItems-1awozwy r-justifyContent-1777fci"
+          role="progressbar"
+        >
+          <div
+            class="css-view-1dbjc4n r-animationDuration-17bb2tj r-animationIterationCount-1muvv40 r-animationKeyframes-127358a r-animationTimingFunction-1ldzwu0 r-height-1r8g8re r-width-1acpoxo"
+          >
+            <svg
+              height="100%"
+              viewBox="0 0 32 32"
+              width="100%"
+            >
+              <circle
+                cx="16"
+                cy="16"
+                fill="none"
+                r="14"
+                stroke-width="4"
+                style="stroke: #007459; opacity: 0.2;"
+              />
+              <circle
+                cx="16"
+                cy="16"
+                fill="none"
+                r="14"
+                stroke-width="4"
+                style="stroke: #007459; stroke-dasharray: 80; stroke-dashoffset: 60;"
+              />
+            </svg>
+          </div>
+        </div>
+      </span>
+    </div>
+  </div>
+</DocumentFragment>
+`;

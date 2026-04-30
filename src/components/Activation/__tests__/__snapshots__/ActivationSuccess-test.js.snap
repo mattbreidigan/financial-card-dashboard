@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ActivationSuccess /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mt4 pb6 mw8 center"
+  >
+    <h2
+      class="f4-half mt0 mb4"
+    >
+      <i
+        class="far fa-check pr2 green"
+      />
+      Your card is activated!
+    </h2>
+    <div
+      class="fw1"
+    >
+      Great! Your credit card is active and ready to use.
+    </div>
+    <button
+      class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2 center w-100 w-auto-ns db mt4"
+    >
+      Return to home
+    </button>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<KardCopy /> should accept className 1`] = `
+<DocumentFragment>
+  <div
+    class="light-ink lh-copy f7 bar"
+  >
+    foo
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<KardCopy /> should render children 1`] = `
+<DocumentFragment>
+  <div
+    class="light-ink lh-copy f7"
+  >
+    foo
+  </div>
+</DocumentFragment>
+`;

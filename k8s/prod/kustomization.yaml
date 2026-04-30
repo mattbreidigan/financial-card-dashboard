@@ -1,0 +1,21 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: user-dashboard
+
+patchesStrategicMerge:
+- bucket-dns-record.patch.yaml
+- bucket-iam-policy.patch.yaml
+- cloudflare-dns-record.patch.yaml
+- load-balancer.patch.yaml
+- load-balancer-backend.patch.yaml
+
+resources:
+- ../base
+- bucket.yaml
+- github-actions.yaml
+
+images:
+- name: app
+  newName: docker-builds.pennywise.cc/cards-dashboard/dashboard
+  newTag: bdacf5f2b1f21cd8ab848241deead15c2fa5bc23

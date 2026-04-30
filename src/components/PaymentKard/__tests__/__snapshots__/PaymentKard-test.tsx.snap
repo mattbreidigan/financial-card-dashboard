@@ -1,0 +1,110 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKard /> should have sane defaults 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    id="payment-kard"
+    role="main"
+  >
+    <div
+      class=""
+    >
+      <div
+        class="ph5 pt5 first-child-br2 first-child-br--top react-shared__kardheader"
+        id="payment-kard-header"
+      >
+        <div
+          data-testid="payment-kard-header-lead-normal"
+        >
+          <div
+            class="mb4"
+          >
+            <h4>
+              Minimum payment due: 
+              $250.50
+            </h4>
+            <p>
+              Saturday, 10/16/21
+               by 5:59 p.m. ET
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pa5 first-child-br2 first-child-br--top pt0"
+      >
+        <div
+          class="flex"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            data-testid="ButtonComponent"
+            style="transform: scale(1);"
+          >
+            <div
+              aria-label="Make Payment"
+              class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-372a9d r-borderRadius-zyh35k r-cursor-1loqt21 r-flexDirection-18u37iz r-height-1sn7ly2 r-justifyContent-1777fci r-paddingHorizontal-1p02zvt r-paddingVertical-1yzf0co r-touchAction-1otgn73"
+              role="button"
+              tabindex="0"
+            >
+              <h5
+                aria-level="5"
+                class="css-reset-4rbku5 css-text-901oao r-color-jwli3a r-display-6koalj r-fontFamily-psh8vq r-fontSize-1i10wst r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H5Component"
+                dir="auto"
+                role="heading"
+              >
+                Make Payment
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="ph5 pb5"
+      >
+        <div
+          class="flex flex-wrap justify-between nt2 nb2"
+        >
+          <a
+            class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+            data-to="payments"
+          >
+            Payments overview
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                fill="#005CC4"
+              />
+            </svg>
+          </a>
+          <a
+            class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+            data-to="payments/add-auto-pay"
+          >
+            Autopay
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                fill="#005CC4"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div />
+</div>
+`;

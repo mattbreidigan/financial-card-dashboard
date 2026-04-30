@@ -1,0 +1,104 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Help /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div>
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      How can we help?
+    </h4>
+    <div
+      class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+      role="main"
+    >
+      <div
+        class="pa5 first-child-br2 first-child-br--top pa5"
+      >
+        <ul
+          class="list sans-serif fw5 f6  pa0 mv0"
+        >
+          <li
+            class="ink bb b--ink-10 bw1 react-shared__dashli"
+          >
+            <a
+              class="ink link f7 pb3 b flex justify-between items-center"
+              href="https://missionlane1604676644.zendesk.com/hc/en-us"
+              target="_blank"
+            >
+              Help Center FAQ
+              <svg
+                height="16"
+                tabindex="-1"
+                viewBox="0 0 320 512"
+                width="16"
+              >
+                <path
+                  d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </a>
+          </li>
+          <li
+            class="ink bb b--ink-10 bw1 react-shared__dashli"
+          >
+            <a
+              class="ink link f7 pv3 b flex justify-between items-center"
+              href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+              target="_blank"
+            >
+              Send us a message
+              <svg
+                height="16"
+                tabindex="-1"
+                viewBox="0 0 320 512"
+                width="16"
+              >
+                <path
+                  d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </a>
+          </li>
+          <li
+            class="ink bb b--ink-10 bw1 react-shared__dashli"
+          >
+            <div
+              class="flex justify-between items-center"
+            >
+              <a
+                class="f7 ink pv3 b link sans-serif"
+                href="tel:+1-855-790-8860"
+              >
+                Call support: 
+                <span
+                  class="blue hover-indigo"
+                >
+                  855-790-8860
+                </span>
+              </a>
+              <svg
+                height="16"
+                tabindex="-1"
+                viewBox="0 0 320 512"
+                width="16"
+              >
+                <path
+                  d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

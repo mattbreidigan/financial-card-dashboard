@@ -1,0 +1,24 @@
+.under_construction {
+  display: grid;
+}
+
+.under_construction .message {
+  margin-bottom: 48px;
+}
+
+@media (min-width: 834px) {
+  .under_construction {
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    max-width: 872px;
+  }
+
+  .under_construction img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+
+  .under_construction .message {
+    margin-bottom: 0;
+  }
+}

@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<UpdateInformationLink /> renders 1`] = `
+<div>
+  <div
+    class="p3"
+  >
+    <div
+      class="css-text-901oao r-cursor-1loqt21 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+      data-testid="P3Component"
+      dir="auto"
+      style="color: rgb(0, 92, 196);"
+    >
+      <span
+        class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+        data-testid="BComponent"
+      >
+        Questions about updating your profile info? Check out this article
+      </span>
+    </div>
+    <div
+      class="mt4 bb b--ink-10 bw1"
+    />
+  </div>
+</div>
+`;

@@ -1,0 +1,118 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKardV2 /> Should render PaymentKard 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    id="payment-kard"
+    role="main"
+  >
+    <div
+      class="flex flex-row"
+    >
+      <div
+        class="w-100"
+      >
+        PaymentKardHeaderV2
+        PaymentKardBodyV2
+        PaymentKardFooter
+      </div>
+    </div>
+  </div>
+  ScheduledPaymentsModal
+</div>
+`;
+
+exports[`<PaymentKardV2 /> Should render PaymentKardRecoveries 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    id="payment-kard"
+    role="main"
+  >
+    <div
+      class="flex flex-column"
+    >
+      <div
+        class="ph5 pt5 first-child-br2 first-child-br--top mb2"
+      >
+        <div
+          class="dn-ns"
+        >
+          <h2
+            aria-level="2"
+            class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1x35g6 r-letterSpacing-icto9i r-lineHeight-37tt59"
+            data-testid="H2Component"
+            dir="auto"
+            role="heading"
+          >
+            Your account is in Recoveries
+          </h2>
+        </div>
+        <div
+          class="dn db-m db-l"
+        >
+          <h3
+            aria-level="3"
+            class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H3Component"
+            dir="auto"
+            role="heading"
+          >
+            Your account is in Recoveries
+          </h3>
+        </div>
+      </div>
+      <p
+        class="p2 ph5 black mv0 mb2-l mb2-ns pt0 pb0 pb0-l pb0-ns"
+      >
+        We’ve charged off your account. Please set up a payment plan.
+      </p>
+      <div
+        class="ph5 pb5"
+      >
+        <div
+          class="flex"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            data-testid="ButtonComponent"
+            style="transform: scale(1);"
+          >
+            <div
+              aria-label="Set up payment plan"
+              class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-372a9d r-borderRadius-zyh35k r-cursor-1loqt21 r-flexDirection-18u37iz r-height-1sn7ly2 r-justifyContent-1777fci r-paddingHorizontal-1dye5f7 r-paddingVertical-5njf8e r-touchAction-1otgn73"
+              role="button"
+              tabindex="0"
+            >
+              <h5
+                aria-level="5"
+                class="css-reset-4rbku5 css-text-901oao r-color-jwli3a r-display-6koalj r-fontFamily-psh8vq r-fontSize-1i10wst r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H5Component"
+                dir="auto"
+                role="heading"
+              >
+                Set up payment plan
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  ScheduledPaymentsModal
+</div>
+`;
+
+exports[`<PaymentKardV2 /> Should render PaymentKardSettled 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    id="payment-kard"
+    role="main"
+  >
+    PaymentKardSettled
+  </div>
+  ScheduledPaymentsModal
+</div>
+`;

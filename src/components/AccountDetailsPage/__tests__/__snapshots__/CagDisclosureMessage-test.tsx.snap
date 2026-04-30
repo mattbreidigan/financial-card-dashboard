@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<CagDisclosureMessage /> should have sane defaults 1`] = `
+<div>
+  <div
+    class="pa6 tc"
+  >
+    <div
+      class="ink sans-serif fw4"
+    >
+      Loading...
+    </div>
+  </div>
+</div>
+`;

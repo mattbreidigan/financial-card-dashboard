@@ -1,0 +1,7 @@
+@import '../../css/_variables.css';
+
+li.pointer#select-another-date--disabled  {
+  opacity: 1.0;
+  color: var(--grey-lightest);
+  cursor: default;
+}

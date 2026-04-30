@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script type="text/javascript" src="%PUBLIC_URL%/threatmetrix-fp-clientlib-v4.js"/>
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-K95TBKF');
+    </script>
+
+    <script src="//cdn.optimizely.com/js/15425660815.js"></script>
+
+    <link rel="shortcut icon" href="%PUBLIC_URL%/favicon-ml-32.png" />
+    <!--
+      Notice the use of %PUBLIC_URL% in the tag above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+    <!-- TODO: deprecate this polyfill library in favor of explicit imports in polyfill.js. leaving for now. -->
+    <script src="https://cdn.polyfill.io/v2/polyfill.min.js?features=es6&excludes=fetch,Promise&flags=gated,always"></script>
+    <title>Your Dashboard</title>
+
+    <!-- TODO: install via a package manager once we can take the time to do it right -->
+    <script src="https://kit.fontawesome.com/f955c38850.js"></script>
+
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
+
+      To begin the development, run `npm start`.
+      To create a production bundle, use `npm run build`.
+    -->
+    <link rel="deep link files" href="%PUBLIC_URL%/.well-known" />
+  </body>
+
+  <script type="text/javascript">
+    if (window.location.hostname && window.location.hostname.includes('.missionlane.com')) {
+      adroll_adv_id = 'N2XRVZHTVJHB5EE4CXKELQ';
+      adroll_pix_id = '4JSFFPXZ3JCHZJ42C2TLK7';
+      adroll_segments = 'fa5a8a43';
+      /* OPTIONAL: provide email to improve user identification */
+      /* adroll_email = "username@example.com"; */
+      (function () {
+        var _onload = function () {
+          if (
+            document.readyState &&
+            !/loaded|complete/.test(document.readyState)
+          ) {
+            setTimeout(_onload, 10);
+            return;
+          }
+          if (!window._adroll_loaded) {
+            _adroll_loaded = true;
+            setTimeout(_onload, 50);
+            return;
+          }
+          var scr = document.createElement('script');
+          var host =
+            'https:' == document.location.protocol
+              ? 'https://s.adroll.com'
+              : 'http://a.adroll.com';
+          scr.setAttribute('async', 'true');
+          scr.type = 'text/javascript';
+          scr.src = host + '/j/roundtrip.js';
+          (
+            (document.getElementsByTagName('head') || [null])[0] ||
+            document.getElementsByTagName('script')[0].parentNode
+          ).appendChild(scr);
+        };
+        if (window.addEventListener) {
+          window.addEventListener('load', _onload, false);
+        } else {
+          window.attachEvent('onload', _onload);
+        }
+      })();
+    }
+  </script>
+</html>

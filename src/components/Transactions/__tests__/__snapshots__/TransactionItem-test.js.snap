@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<TransactionItem /> should correctly show non-pending transaction 1`] = `
+<DocumentFragment>
+  <li
+    class="list flex mb3"
+  >
+    <div
+      class="pt1 pb1 w-100 flex flex-row justify-between"
+    >
+      <div
+        class="flex flex-column"
+        style="min-width: 0;"
+      >
+        <p
+          class="mv0 pb1 pr2 truncate b ink"
+        >
+          Posted Purchase
+        </p>
+        <p
+          class="f8 mv0"
+        >
+          Jan 13, 1970
+        </p>
+      </div>
+      <p
+        class="f8 mv0 ink"
+      >
+        $1.00
+      </p>
+    </div>
+  </li>
+</DocumentFragment>
+`;
+
+exports[`<TransactionItem /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <li
+    class="list flex mb3"
+  >
+    <div
+      class="pt1 pb1 w-100 flex flex-row justify-between"
+    >
+      <div
+        class="flex flex-column"
+        style="min-width: 0;"
+      >
+        <p
+          class="mv0 pb1 pr2 truncate"
+        >
+          Payment - Thank You
+        </p>
+        <p
+          class="f8 mv0"
+        >
+          Pending
+        </p>
+      </div>
+      <p
+        class="f8 mv0"
+      >
+        $5.00
+      </p>
+    </div>
+  </li>
+</DocumentFragment>
+`;

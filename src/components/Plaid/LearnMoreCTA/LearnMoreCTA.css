@@ -1,0 +1,48 @@
+.LearnMoreCTA {
+  display: flex;
+  justify-content: space-between;
+  height: 136px;
+  background-color: #d9f2e8;
+  background-image: url('assets/swoop.svg');
+  background-repeat: no-repeat;
+  background-position: right;
+  border-radius: 4px;
+}
+
+.LearnMoreCTA_copy {
+  margin-left: 24px;
+}
+
+.LearnMoreCTA_illustration {
+  display: flex;
+  align-content: center;
+}
+
+.LearnMoreCTA_header {
+  padding-top: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  color: #122c26;
+  margin-bottom: 8px;
+}
+
+.LearnMoreCTA_message {
+  font-weight: 450;
+  font-size: 14px;
+  line-height: 20px;
+  display: flex;
+  color: #122c26;
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.LearnMoreCTA_button {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #005cc4;
+  cursor: pointer;
+}

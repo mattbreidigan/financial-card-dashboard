@@ -1,0 +1,15 @@
+@import '~@missionlane/react-shared-ui-library/lib/globals.css';
+
+/**
+ * Added to make the bottom chrome on ios safari visible all the time because
+ * of the "dead zone" that safari adds.
+ *
+ * https://www.eventbrite.com/engineering/mobile-safari-why/
+ */
+html,
+body {
+  height: 100%;
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+  -webkit-font-smoothing: antialiased;
+}

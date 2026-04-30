@@ -1,0 +1,90 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Confirmation /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div>
+    <div
+      class="bg-white flow-header-full-width"
+    >
+      <div
+        class="ph3 ph0-l pb1 mw8 mh2 center"
+      >
+        <h1
+          class="f3 fw6 mv2 mv3-l ink"
+        >
+          Bank account added
+        </h1>
+      </div>
+    </div>
+    <div
+      class="mw8 center ph3 mb7 ph0-l flex-l"
+    >
+      <div
+        class="w-40-l w-50-m"
+      >
+        <p
+          class="sans-serif b mb4 ink"
+        >
+          <i
+            class="far fa-check green mr2"
+          />
+          Your account is ready to use
+        </p>
+        <table
+          class="sans-serif tl react-shared__key_value_table"
+        >
+          <tbody
+            class="react-shared__key_value_table"
+          >
+            <tr
+              class="react-shared__key_value_th"
+            >
+              <th
+                class="fw6 pt2 pr3 fw7 w-50 ink"
+              >
+                Bank
+              </th>
+              <td
+                class="fw5 ink-70 pt2 w-50 fw5 ink-70"
+              />
+            </tr>
+            <tr
+              class="react-shared__key_value_th"
+            >
+              <th
+                class="fw6 pt2 pr3 fw7 w-50 ink"
+              >
+                Routing no.
+              </th>
+              <td
+                class="fw5 ink-70 pt2 w-50 fw5 ink-70"
+              />
+            </tr>
+            <tr
+              class="react-shared__key_value_th"
+            >
+              <th
+                class="fw6 pt2 pr3 fw7 w-50 ink"
+              >
+                Account no.
+              </th>
+              <td
+                class="fw5 ink-70 pt2 w-50 fw5 ink-70 fs-hide"
+              />
+            </tr>
+          </tbody>
+        </table>
+        <a
+          href="/"
+        >
+          <button
+            class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 blue bg-transparent b--blue hover-indigo hover-b--indigo w-100 ph4 pv2 mt3"
+          >
+            Return to dashboard
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

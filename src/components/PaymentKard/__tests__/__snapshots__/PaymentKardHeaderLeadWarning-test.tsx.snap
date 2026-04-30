@@ -1,0 +1,33 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKardHeaderLeadWarning /> renders correct charged off state renders recovery state if charged off and not payment plan eligible 1`] = `
+<DocumentFragment>
+  <div
+    class="mt2 mb3"
+  >
+    <span
+      class="br2 pv1 ph2 bg-red white f7 b br2 pa1 bg-red"
+    >
+      <b
+        class="white"
+      >
+        Past Due
+      </b>
+    </span>
+  </div>
+  <p>
+    Contact us at 
+    <a
+      class="link sans-serif"
+      href="tel:+1-888-695-8536"
+    >
+      <span
+        class="blue hover-indigo"
+      >
+        888-695-8536
+      </span>
+    </a>
+     if you have any questions.
+  </p>
+</DocumentFragment>
+`;

@@ -1,0 +1,1985 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<CardActivationFraudDashboard /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mw8 center mb6"
+  >
+    <div
+      class="flex-l flex-row-l mt4"
+    >
+      <div
+        class="flex flex-row-l flex-column flex-wrap"
+      >
+        <div
+          class="w-50-l pr3-l mb3 mb0-l"
+        >
+          <div
+            class="bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <img
+              alt="Exclamation"
+              src="exclamation.svg"
+            />
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <div
+                class="nb3 flex flex-wrap items-center-ns justify-between-ns flex-column flex-row-ns"
+              />
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p>
+                  We take security and privacy very seriously at Mission Lane. That's why we take a second look at every account after application. During this review, we noticed some inconsistencies in your information, so, for your security, 
+                  <strong>
+                    we've temporarily restricted your account.
+                  </strong>
+                </p>
+                <p>
+                  To resolve this restriction so that you can activate and use your Mission Lane card, go here:
+                </p>
+                <div
+                  class="tc"
+                >
+                  <button
+                    class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2"
+                  >
+                     Take Action 
+                  </button>
+                </div>
+                <p>
+                  We're sorry for the inconvenience, and we want you to know that we're committed to safeguarding the security of all of our cardholders.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="w-50-l pl3-l"
+        >
+          <div
+            class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <div
+              class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+            >
+              <div
+                class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+              >
+                <i
+                  class="fas fa-graduation-cap f-headline lh-title purple"
+                />
+              </div>
+            </div>
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <h4
+                class="mb2"
+              >
+                Boost your financial literacy
+              </h4>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p
+                  class="mb0"
+                >
+                  Watch 2–4 minute videos, designed to help you improve your financial health.
+                </p>
+              </div>
+            </div>
+            <div
+              class="ph5 pb5"
+            >
+              <a
+                class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+                data-to="https://www.missionlane.com/card/education/home"
+              >
+                Start learning
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 320 512"
+                  width="16"
+                >
+                  <path
+                    d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div
+            class="mt5"
+          >
+            <h4
+              aria-level="4"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H4Component"
+              dir="auto"
+              role="heading"
+            >
+              How can we help?
+            </h4>
+            <div
+              class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top pa5"
+              >
+                <ul
+                  class="list sans-serif fw5 f6  pa0 mv0"
+                >
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pb3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us"
+                      target="_blank"
+                    >
+                      Help Center FAQ
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pv3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+                      target="_blank"
+                    >
+                      Send us a message
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <div
+                      class="flex justify-between items-center"
+                    >
+                      <a
+                        class="f7 ink pv3 b link sans-serif"
+                        href="tel:+1-855-790-8860"
+                      >
+                        Call support: 
+                        <span
+                          class="blue hover-indigo"
+                        >
+                          855-790-8860
+                        </span>
+                      </a>
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<CardDelayedDashboard /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mw8 center mb6"
+  >
+    <div
+      class="flex-l flex-row-l mt4"
+    >
+      <div
+        class="flex flex-row-l flex-column flex-wrap"
+      >
+        <div
+          class="w-50-l pr3-l mb3 mb0-l"
+        >
+          <div
+            class="bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <img
+              alt="hourglass"
+              src="hourglass.png"
+            />
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <div
+                class="nb3 flex flex-wrap items-center-ns justify-between-ns flex-column flex-row-ns"
+              >
+                <h4
+                  aria-level="4"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                  data-testid="H4Component"
+                  dir="auto"
+                  role="heading"
+                  style="margin-bottom: 24px;"
+                >
+                  Still waiting for your card?
+                </h4>
+                <div
+                  class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                  data-testid="LinkComponent"
+                  dir="auto"
+                  role="link"
+                  style="margin-bottom: 24px; text-decoration: none;"
+                  tabindex="0"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                  >
+                    <div
+                      class="inline-flex items-center"
+                    >
+                      Account details
+                      <div
+                        class="css-view-1dbjc4n r-display-xoduu5"
+                        style="height: 4px; width: 4px;"
+                      />
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </span>
+                </div>
+              </div>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p>
+                  It’s been 30 days since we issued your credit card so it should’ve arrived by now.
+                </p>
+                <p>
+                  We mailed it to:
+                </p>
+                <div
+                  class="ml2 pv2 ph3 bl bw2 b--ink-10"
+                >
+                  Mock CustomerAddress
+                </div>
+                <p>
+                  If you haven’t received it, 
+                </p>
+                <div
+                  class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                  data-testid="LinkComponent"
+                  dir="auto"
+                  role="link"
+                  style="text-decoration: none;"
+                  tabindex="0"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                  >
+                    send us a message
+                  </span>
+                </div>
+                 or call our customer support team at 
+                <a
+                  class="inline-link hover-indigo link sans-serif"
+                  href="tel:+1-855-790-8860"
+                >
+                  <span
+                    class="blue hover-indigo"
+                  >
+                    855-790-8860
+                  </span>
+                </a>
+                .
+                <p />
+                <div>
+                  <h4
+                    aria-level="4"
+                    class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                    data-testid="H4Component"
+                    dir="auto"
+                    role="heading"
+                  >
+                    Have your card?
+                  </h4>
+                  <br />
+                  <a
+                    href="/activate"
+                  >
+                    <button
+                      class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2 mt3"
+                    >
+                      Activate Card
+                    </button>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="w-50-l pl3-l"
+        >
+          <div>
+            <div />
+            <div
+              class="relative mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              id="onboarding-add-account"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top"
+              >
+                <div
+                  class="flex"
+                >
+                  <h4
+                    class="mb2 w-70 w-70 mv4 mv3-ns"
+                  >
+                    Add a Payment Method
+                  </h4>
+                  <img
+                    alt="autopay"
+                    class="absolute right-0 top-1 w-15"
+                    src="throwingMoney.svg"
+                  />
+                </div>
+                <div
+                  class="light-ink lh-copy f7"
+                >
+                  <p
+                    class="mb4"
+                  >
+                    While you wait, link the bank account you'll use to make future payments.
+                  </p>
+                  <div
+                    class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+                    data-testid="list-item"
+                    tabindex="0"
+                  >
+                    <div
+                      class="css-view-1dbjc4n r-alignItems-1awozwy"
+                      style="flex-direction: row;"
+                    >
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="padding-right: 16px;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                          data-testid="BubbleIcon"
+                          style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+                        >
+                          <div
+                            class="css-view-1dbjc4n r-transform-10xaksk"
+                          >
+                            <svg
+                              height="16"
+                              tabindex="-1"
+                              viewBox="0 0 320 512"
+                              width="16"
+                            >
+                              <path
+                                d="M184 73.46C211.3 76.26 236.8 81.56 255.5 85.98C268.4 89.03 276.4 101.1 273.4 114.9C270.3 127.8 257.4 135.7 244.5 132.7C213.7 125.4 168.9 117 130.6 120.2C111.6 121.7 96.18 125.1 85.27 132.9C75.19 139.3 67.98 148.5 65.09 163.3C62.82 175 64.4 182.5 67.05 187.9C69.87 193.5 75.14 199.1 84.19 204.7C103.4 216.6 131.1 224.1 165.9 232.7L168.2 233.3C199.2 241.2 234.9 250.3 261.1 266.5C275 275.1 287.9 286.7 295.9 302.7C304 318.1 305.1 337.5 302 357.8C295.1 393.2 269.4 416.3 237.5 428.4C221.4 434.6 203.3 438.2 184 439.4V488C184 501.3 173.3 512 160 512C146.7 512 136 501.3 136 488V438.3C132.7 437.9 129.4 437.5 126.1 437.1L125.1 437C101.1 433.4 57.02 423.2 30.25 411.3C18.14 405.9 12.69 391.7 18.07 379.6C23.45 367.5 37.64 362 49.75 367.4C70.96 376.8 110.2 386.2 132.8 389.5C168.4 394.5 198.8 391.8 220.4 383.6C241.5 375.5 252.1 363.3 254.9 348.7C257.2 336.1 255.6 329.5 252.9 324.1C250.1 318.5 244.9 312.9 235.8 307.3C216.6 295.4 188 287.9 154.1 279.3L151.8 278.7C120.8 270.8 85.09 261.7 58.92 245.5C44.98 236.9 32.13 225.3 24.12 209.3C15.96 193 14.03 174.5 17.98 154.2C23.46 125.1 38.71 105.6 59.54 92.39C79.54 79.68 103.5 74.2 126.7 72.32C129.8 72.07 132.9 71.88 136 71.74V24C136 10.75 146.7 0 160 0C173.3 0 184 10.75 184 24L184 73.46z"
+                                fill="#005CC4"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="flex: 1; flex-direction: row; justify-content: space-between;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n"
+                          style="flex: 1; padding-right: 8px;"
+                        >
+                          <div
+                            class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Fast Add
+                          </div>
+                          <div
+                            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Connect your account through Plaid in just a few steps.
+                          </div>
+                        </div>
+                        <div
+                          class="css-view-1dbjc4n r-justifyContent-1777fci"
+                        >
+                          <svg
+                            height="16"
+                            tabindex="-1"
+                            viewBox="0 0 320 512"
+                            width="16"
+                          >
+                            <path
+                              d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                              fill="#005CC4"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+                    data-testid="list-item"
+                    tabindex="0"
+                  >
+                    <div
+                      class="css-view-1dbjc4n r-alignItems-1awozwy"
+                      style="flex-direction: row;"
+                    >
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="padding-right: 16px;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                          data-testid="BubbleIcon"
+                          style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+                        >
+                          <div
+                            class="css-view-1dbjc4n r-transform-10xaksk"
+                          >
+                            <svg
+                              height="16"
+                              tabindex="-1"
+                              viewBox="0 0 320 512"
+                              width="16"
+                            >
+                              <path
+                                d="M184 73.46C211.3 76.26 236.8 81.56 255.5 85.98C268.4 89.03 276.4 101.1 273.4 114.9C270.3 127.8 257.4 135.7 244.5 132.7C213.7 125.4 168.9 117 130.6 120.2C111.6 121.7 96.18 125.1 85.27 132.9C75.19 139.3 67.98 148.5 65.09 163.3C62.82 175 64.4 182.5 67.05 187.9C69.87 193.5 75.14 199.1 84.19 204.7C103.4 216.6 131.1 224.1 165.9 232.7L168.2 233.3C199.2 241.2 234.9 250.3 261.1 266.5C275 275.1 287.9 286.7 295.9 302.7C304 318.1 305.1 337.5 302 357.8C295.1 393.2 269.4 416.3 237.5 428.4C221.4 434.6 203.3 438.2 184 439.4V488C184 501.3 173.3 512 160 512C146.7 512 136 501.3 136 488V438.3C132.7 437.9 129.4 437.5 126.1 437.1L125.1 437C101.1 433.4 57.02 423.2 30.25 411.3C18.14 405.9 12.69 391.7 18.07 379.6C23.45 367.5 37.64 362 49.75 367.4C70.96 376.8 110.2 386.2 132.8 389.5C168.4 394.5 198.8 391.8 220.4 383.6C241.5 375.5 252.1 363.3 254.9 348.7C257.2 336.1 255.6 329.5 252.9 324.1C250.1 318.5 244.9 312.9 235.8 307.3C216.6 295.4 188 287.9 154.1 279.3L151.8 278.7C120.8 270.8 85.09 261.7 58.92 245.5C44.98 236.9 32.13 225.3 24.12 209.3C15.96 193 14.03 174.5 17.98 154.2C23.46 125.1 38.71 105.6 59.54 92.39C79.54 79.68 103.5 74.2 126.7 72.32C129.8 72.07 132.9 71.88 136 71.74V24C136 10.75 146.7 0 160 0C173.3 0 184 10.75 184 24L184 73.46z"
+                                fill="#005CC4"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="flex: 1; flex-direction: row; justify-content: space-between;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n"
+                          style="flex: 1; padding-right: 8px;"
+                        >
+                          <div
+                            class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Manual Add
+                          </div>
+                          <div
+                            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Connect your account with routing and account numbers
+                          </div>
+                        </div>
+                        <div
+                          class="css-view-1dbjc4n r-justifyContent-1777fci"
+                        >
+                          <svg
+                            height="16"
+                            tabindex="-1"
+                            viewBox="0 0 320 512"
+                            width="16"
+                          >
+                            <path
+                              d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                              fill="#005CC4"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <div
+              class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+            >
+              <div
+                class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+              >
+                <i
+                  class="fas fa-graduation-cap f-headline lh-title purple"
+                />
+              </div>
+            </div>
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <h4
+                class="mb2"
+              >
+                Boost your financial literacy
+              </h4>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p
+                  class="mb0"
+                >
+                  Watch 2–4 minute videos, designed to help you improve your financial health.
+                </p>
+              </div>
+            </div>
+            <div
+              class="ph5 pb5"
+            >
+              <a
+                class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+                data-to="https://www.missionlane.com/card/education/home"
+              >
+                Start learning
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 320 512"
+                  width="16"
+                >
+                  <path
+                    d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div
+            class="mt5"
+          >
+            <h4
+              aria-level="4"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H4Component"
+              dir="auto"
+              role="heading"
+            >
+              How can we help?
+            </h4>
+            <div
+              class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top pa5"
+              >
+                <ul
+                  class="list sans-serif fw5 f6  pa0 mv0"
+                >
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pb3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us"
+                      target="_blank"
+                    >
+                      Help Center FAQ
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pv3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+                      target="_blank"
+                    >
+                      Send us a message
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <div
+                      class="flex justify-between items-center"
+                    >
+                      <a
+                        class="f7 ink pv3 b link sans-serif"
+                        href="tel:+1-855-790-8860"
+                      >
+                        Call support: 
+                        <span
+                          class="blue hover-indigo"
+                        >
+                          855-790-8860
+                        </span>
+                      </a>
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<CardMailedDashboard /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mw8 center mb6"
+  >
+    <div
+      class="flex-l flex-row-l mt4"
+    >
+      <div
+        class="flex flex-row-l flex-column flex-wrap"
+      >
+        <div
+          class="w-50-l pr3-l mb3 mb0-l"
+        >
+          <div
+            class="bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <img
+              alt="truck"
+              src="truckHeader.png"
+            />
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <div
+                class="nb3 flex flex-wrap items-center-ns justify-between-ns flex-column flex-row-ns"
+              >
+                <h4
+                  aria-level="4"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                  data-testid="H4Component"
+                  dir="auto"
+                  role="heading"
+                  style="margin-bottom: 24px;"
+                >
+                  Your card is on the way
+                </h4>
+                <div
+                  class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                  data-testid="LinkComponent"
+                  dir="auto"
+                  role="link"
+                  style="margin-bottom: 24px; text-decoration: none;"
+                  tabindex="0"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                  >
+                    <div
+                      class="inline-flex items-center"
+                    >
+                      Account details
+                      <div
+                        class="css-view-1dbjc4n r-display-xoduu5"
+                        style="height: 4px; width: 4px;"
+                      />
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </span>
+                </div>
+              </div>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p>
+                  We're mailing your credit card with activation instructions. It should arrive in 7-14 calendar days.
+                </p>
+                <p />
+                <p>
+                  We’re mailing it to:
+                </p>
+                <div
+                  class="ml2 pv2 ph3 bl bw2 b--ink-10"
+                >
+                  Mock CustomerAddress
+                </div>
+                <p />
+              </div>
+              <div>
+                <h4
+                  aria-level="4"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                  data-testid="H4Component"
+                  dir="auto"
+                  role="heading"
+                >
+                  Have your card?
+                </h4>
+                <br />
+                <a
+                  href="/activate"
+                >
+                  <button
+                    class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2 mt3"
+                  >
+                    Activate Card
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="w-50-l pl3-l"
+        >
+          <div>
+            <div />
+            <div
+              class="relative mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              id="onboarding-add-account"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top"
+              >
+                <div
+                  class="flex"
+                >
+                  <h4
+                    class="mb2 w-70 w-70 mv4 mv3-ns"
+                  >
+                    Add a Payment Method
+                  </h4>
+                  <img
+                    alt="autopay"
+                    class="absolute right-0 top-1 w-15"
+                    src="throwingMoney.svg"
+                  />
+                </div>
+                <div
+                  class="light-ink lh-copy f7"
+                >
+                  <p
+                    class="mb4"
+                  >
+                    While you wait, link the bank account you'll use to make future payments.
+                  </p>
+                  <div
+                    class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+                    data-testid="list-item"
+                    tabindex="0"
+                  >
+                    <div
+                      class="css-view-1dbjc4n r-alignItems-1awozwy"
+                      style="flex-direction: row;"
+                    >
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="padding-right: 16px;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                          data-testid="BubbleIcon"
+                          style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+                        >
+                          <div
+                            class="css-view-1dbjc4n r-transform-10xaksk"
+                          >
+                            <svg
+                              height="16"
+                              tabindex="-1"
+                              viewBox="0 0 320 512"
+                              width="16"
+                            >
+                              <path
+                                d="M184 73.46C211.3 76.26 236.8 81.56 255.5 85.98C268.4 89.03 276.4 101.1 273.4 114.9C270.3 127.8 257.4 135.7 244.5 132.7C213.7 125.4 168.9 117 130.6 120.2C111.6 121.7 96.18 125.1 85.27 132.9C75.19 139.3 67.98 148.5 65.09 163.3C62.82 175 64.4 182.5 67.05 187.9C69.87 193.5 75.14 199.1 84.19 204.7C103.4 216.6 131.1 224.1 165.9 232.7L168.2 233.3C199.2 241.2 234.9 250.3 261.1 266.5C275 275.1 287.9 286.7 295.9 302.7C304 318.1 305.1 337.5 302 357.8C295.1 393.2 269.4 416.3 237.5 428.4C221.4 434.6 203.3 438.2 184 439.4V488C184 501.3 173.3 512 160 512C146.7 512 136 501.3 136 488V438.3C132.7 437.9 129.4 437.5 126.1 437.1L125.1 437C101.1 433.4 57.02 423.2 30.25 411.3C18.14 405.9 12.69 391.7 18.07 379.6C23.45 367.5 37.64 362 49.75 367.4C70.96 376.8 110.2 386.2 132.8 389.5C168.4 394.5 198.8 391.8 220.4 383.6C241.5 375.5 252.1 363.3 254.9 348.7C257.2 336.1 255.6 329.5 252.9 324.1C250.1 318.5 244.9 312.9 235.8 307.3C216.6 295.4 188 287.9 154.1 279.3L151.8 278.7C120.8 270.8 85.09 261.7 58.92 245.5C44.98 236.9 32.13 225.3 24.12 209.3C15.96 193 14.03 174.5 17.98 154.2C23.46 125.1 38.71 105.6 59.54 92.39C79.54 79.68 103.5 74.2 126.7 72.32C129.8 72.07 132.9 71.88 136 71.74V24C136 10.75 146.7 0 160 0C173.3 0 184 10.75 184 24L184 73.46z"
+                                fill="#005CC4"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="flex: 1; flex-direction: row; justify-content: space-between;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n"
+                          style="flex: 1; padding-right: 8px;"
+                        >
+                          <div
+                            class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Fast Add
+                          </div>
+                          <div
+                            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Connect your account through Plaid in just a few steps.
+                          </div>
+                        </div>
+                        <div
+                          class="css-view-1dbjc4n r-justifyContent-1777fci"
+                        >
+                          <svg
+                            height="16"
+                            tabindex="-1"
+                            viewBox="0 0 320 512"
+                            width="16"
+                          >
+                            <path
+                              d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                              fill="#005CC4"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+                    data-testid="list-item"
+                    tabindex="0"
+                  >
+                    <div
+                      class="css-view-1dbjc4n r-alignItems-1awozwy"
+                      style="flex-direction: row;"
+                    >
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="padding-right: 16px;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                          data-testid="BubbleIcon"
+                          style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+                        >
+                          <div
+                            class="css-view-1dbjc4n r-transform-10xaksk"
+                          >
+                            <svg
+                              height="16"
+                              tabindex="-1"
+                              viewBox="0 0 320 512"
+                              width="16"
+                            >
+                              <path
+                                d="M184 73.46C211.3 76.26 236.8 81.56 255.5 85.98C268.4 89.03 276.4 101.1 273.4 114.9C270.3 127.8 257.4 135.7 244.5 132.7C213.7 125.4 168.9 117 130.6 120.2C111.6 121.7 96.18 125.1 85.27 132.9C75.19 139.3 67.98 148.5 65.09 163.3C62.82 175 64.4 182.5 67.05 187.9C69.87 193.5 75.14 199.1 84.19 204.7C103.4 216.6 131.1 224.1 165.9 232.7L168.2 233.3C199.2 241.2 234.9 250.3 261.1 266.5C275 275.1 287.9 286.7 295.9 302.7C304 318.1 305.1 337.5 302 357.8C295.1 393.2 269.4 416.3 237.5 428.4C221.4 434.6 203.3 438.2 184 439.4V488C184 501.3 173.3 512 160 512C146.7 512 136 501.3 136 488V438.3C132.7 437.9 129.4 437.5 126.1 437.1L125.1 437C101.1 433.4 57.02 423.2 30.25 411.3C18.14 405.9 12.69 391.7 18.07 379.6C23.45 367.5 37.64 362 49.75 367.4C70.96 376.8 110.2 386.2 132.8 389.5C168.4 394.5 198.8 391.8 220.4 383.6C241.5 375.5 252.1 363.3 254.9 348.7C257.2 336.1 255.6 329.5 252.9 324.1C250.1 318.5 244.9 312.9 235.8 307.3C216.6 295.4 188 287.9 154.1 279.3L151.8 278.7C120.8 270.8 85.09 261.7 58.92 245.5C44.98 236.9 32.13 225.3 24.12 209.3C15.96 193 14.03 174.5 17.98 154.2C23.46 125.1 38.71 105.6 59.54 92.39C79.54 79.68 103.5 74.2 126.7 72.32C129.8 72.07 132.9 71.88 136 71.74V24C136 10.75 146.7 0 160 0C173.3 0 184 10.75 184 24L184 73.46z"
+                                fill="#005CC4"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="flex: 1; flex-direction: row; justify-content: space-between;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n"
+                          style="flex: 1; padding-right: 8px;"
+                        >
+                          <div
+                            class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Manual Add
+                          </div>
+                          <div
+                            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Connect your account with routing and account numbers
+                          </div>
+                        </div>
+                        <div
+                          class="css-view-1dbjc4n r-justifyContent-1777fci"
+                        >
+                          <svg
+                            height="16"
+                            tabindex="-1"
+                            viewBox="0 0 320 512"
+                            width="16"
+                          >
+                            <path
+                              d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                              fill="#005CC4"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <div
+              class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+            >
+              <div
+                class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+              >
+                <i
+                  class="fas fa-graduation-cap f-headline lh-title purple"
+                />
+              </div>
+            </div>
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <h4
+                class="mb2"
+              >
+                Boost your financial literacy
+              </h4>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p
+                  class="mb0"
+                >
+                  Watch 2–4 minute videos, designed to help you improve your financial health.
+                </p>
+              </div>
+            </div>
+            <div
+              class="ph5 pb5"
+            >
+              <a
+                class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+                data-to="https://www.missionlane.com/card/education/home"
+              >
+                Start learning
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 320 512"
+                  width="16"
+                >
+                  <path
+                    d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div
+            class="mt5"
+          >
+            <h4
+              aria-level="4"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H4Component"
+              dir="auto"
+              role="heading"
+            >
+              How can we help?
+            </h4>
+            <div
+              class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top pa5"
+              >
+                <ul
+                  class="list sans-serif fw5 f6  pa0 mv0"
+                >
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pb3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us"
+                      target="_blank"
+                    >
+                      Help Center FAQ
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pv3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+                      target="_blank"
+                    >
+                      Send us a message
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <div
+                      class="flex justify-between items-center"
+                    >
+                      <a
+                        class="f7 ink pv3 b link sans-serif"
+                        href="tel:+1-855-790-8860"
+                      >
+                        Call support: 
+                        <span
+                          class="blue hover-indigo"
+                        >
+                          855-790-8860
+                        </span>
+                      </a>
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<DeliveryFailedDashboard /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mw8 center mb6"
+  >
+    <div
+      class="flex-l flex-row-l mt4"
+    >
+      <div
+        class="flex flex-row-l flex-column flex-wrap"
+      >
+        <div
+          class="w-50-l pr3-l mb3 mb0-l"
+        >
+          <div
+            class="bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <img
+              alt="returned card"
+              src="returnedCard.png"
+            />
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <div
+                class="nb3 flex flex-wrap items-center-ns justify-between-ns flex-column flex-row-ns"
+              >
+                <h4
+                  aria-level="4"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                  data-testid="H4Component"
+                  dir="auto"
+                  role="heading"
+                  style="margin-bottom: 24px;"
+                >
+                  We couldn't deliver your card
+                </h4>
+                <div
+                  class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                  data-testid="LinkComponent"
+                  dir="auto"
+                  role="link"
+                  style="margin-bottom: 24px; text-decoration: none;"
+                  tabindex="0"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                  >
+                    <div
+                      class="inline-flex items-center"
+                    >
+                      Account details
+                      <div
+                        class="css-view-1dbjc4n r-display-xoduu5"
+                        style="height: 4px; width: 4px;"
+                      />
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </span>
+                </div>
+              </div>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p>
+                  Your credit card was sent back. Please 
+                </p>
+                <div
+                  class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                  data-testid="LinkComponent"
+                  dir="auto"
+                  role="link"
+                  style="text-decoration: none;"
+                  tabindex="0"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                  >
+                    send us a message
+                  </span>
+                </div>
+                 or call our customer support team at 
+                <a
+                  class="inline-link hover-indigo link sans-serif"
+                  href="tel:+1-855-790-8860"
+                >
+                  <span
+                    class="blue hover-indigo"
+                  >
+                    855-790-8860
+                  </span>
+                </a>
+                .
+                <p />
+                <p>
+                  We mailed it to:
+                </p>
+                <div
+                  class="ml2 pv2 ph3 bl bw2 b--ink-10"
+                >
+                  Mock CustomerAddress
+                </div>
+                <div
+                  class="flex flex-wrap justify-between mt4"
+                >
+                  <div
+                    class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                    data-testid="LinkComponent"
+                    dir="auto"
+                    role="link"
+                    style="text-decoration: none;"
+                    tabindex="0"
+                  >
+                    <span
+                      class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                      data-testid="P3Component"
+                    >
+                      <div
+                        class="inline-flex items-center"
+                      >
+                        Send us a message
+                        <div
+                          class="css-view-1dbjc4n r-display-xoduu5"
+                          style="height: 4px; width: 4px;"
+                        />
+                        <svg
+                          height="16"
+                          tabindex="-1"
+                          viewBox="0 0 320 512"
+                          width="16"
+                        >
+                          <path
+                            d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                            fill="#005CC4"
+                          />
+                        </svg>
+                      </div>
+                    </span>
+                  </div>
+                  <a
+                    class="pv3 hover-indigo justify-between link sans-serif flex items-center"
+                    href="tel:+1-855-790-8860"
+                  >
+                    <span
+                      class="blue hover-indigo"
+                    />
+                    Call us
+                    <svg
+                      height="16"
+                      tabindex="-1"
+                      viewBox="0 0 320 512"
+                      width="16"
+                    >
+                      <path
+                        d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                        fill="#005CC4"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="w-50-l pl3-l"
+        >
+          <div
+            class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <div
+              class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+            >
+              <div
+                class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+              >
+                <i
+                  class="fas fa-graduation-cap f-headline lh-title purple"
+                />
+              </div>
+            </div>
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <h4
+                class="mb2"
+              >
+                Boost your financial literacy
+              </h4>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p
+                  class="mb0"
+                >
+                  Watch 2–4 minute videos, designed to help you improve your financial health.
+                </p>
+              </div>
+            </div>
+            <div
+              class="ph5 pb5"
+            >
+              <a
+                class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+                data-to="https://www.missionlane.com/card/education/home"
+              >
+                Start learning
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 320 512"
+                  width="16"
+                >
+                  <path
+                    d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div
+            class="mt5"
+          >
+            <h4
+              aria-level="4"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H4Component"
+              dir="auto"
+              role="heading"
+            >
+              How can we help?
+            </h4>
+            <div
+              class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top pa5"
+              >
+                <ul
+                  class="list sans-serif fw5 f6  pa0 mv0"
+                >
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pb3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us"
+                      target="_blank"
+                    >
+                      Help Center FAQ
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pv3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+                      target="_blank"
+                    >
+                      Send us a message
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <div
+                      class="flex justify-between items-center"
+                    >
+                      <a
+                        class="f7 ink pv3 b link sans-serif"
+                        href="tel:+1-855-790-8860"
+                      >
+                        Call support: 
+                        <span
+                          class="blue hover-indigo"
+                        >
+                          855-790-8860
+                        </span>
+                      </a>
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PreCardMailedDashboard /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="mw8 center mb6"
+  >
+    <div
+      class="flex-l flex-row-l mt4"
+    >
+      <div
+        class="flex flex-row-l flex-column flex-wrap"
+      >
+        <div
+          class="w-50-l pr3-l mb3 mb0-l"
+        >
+          <div
+            class="bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <img
+              alt="truck"
+              src="truckHeader.png"
+            />
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <div
+                class="nb3 flex flex-wrap items-center-ns justify-between-ns flex-column flex-row-ns"
+              >
+                <h4
+                  aria-level="4"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                  data-testid="H4Component"
+                  dir="auto"
+                  role="heading"
+                  style="margin-bottom: 24px;"
+                >
+                  Your card is on the way!
+                </h4>
+                <div
+                  class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                  data-testid="LinkComponent"
+                  dir="auto"
+                  role="link"
+                  style="margin-bottom: 24px; text-decoration: none;"
+                  tabindex="0"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                  >
+                    <div
+                      class="inline-flex items-center"
+                    >
+                      Account details
+                      <div
+                        class="css-view-1dbjc4n r-display-xoduu5"
+                        style="height: 4px; width: 4px;"
+                      />
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </span>
+                </div>
+              </div>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p>
+                  We're mailing your credit card with activation instructions. It should arrive in 7-14 calendar days.
+                </p>
+                <p />
+                <p>
+                  We’re mailing it to:
+                </p>
+                <div
+                  class="ml2 pv2 ph3 bl bw2 b--ink-10"
+                >
+                  Mock CustomerAddress
+                </div>
+                <p />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="w-50-l pl3-l"
+        >
+          <div>
+            <div />
+            <div
+              class="relative mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              id="onboarding-add-account"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top"
+              >
+                <div
+                  class="flex"
+                >
+                  <h4
+                    class="mb2 w-70 w-70 mv4 mv3-ns"
+                  >
+                    Add a Payment Method
+                  </h4>
+                  <img
+                    alt="autopay"
+                    class="absolute right-0 top-1 w-15"
+                    src="throwingMoney.svg"
+                  />
+                </div>
+                <div
+                  class="light-ink lh-copy f7"
+                >
+                  <p
+                    class="mb4"
+                  >
+                    While you wait, link the bank account you'll use to make future payments.
+                  </p>
+                  <div
+                    class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+                    data-testid="list-item"
+                    tabindex="0"
+                  >
+                    <div
+                      class="css-view-1dbjc4n"
+                      style="align-items: center; flex-direction: row;"
+                    >
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="padding-right: 16px;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                          data-testid="BubbleIcon"
+                          style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+                        >
+                          <div
+                            class="css-view-1dbjc4n r-transform-10xaksk"
+                          >
+                            <svg
+                              height="16"
+                              tabindex="-1"
+                              viewBox="0 0 320 512"
+                              width="16"
+                            >
+                              <path
+                                d="M184 73.46C211.3 76.26 236.8 81.56 255.5 85.98C268.4 89.03 276.4 101.1 273.4 114.9C270.3 127.8 257.4 135.7 244.5 132.7C213.7 125.4 168.9 117 130.6 120.2C111.6 121.7 96.18 125.1 85.27 132.9C75.19 139.3 67.98 148.5 65.09 163.3C62.82 175 64.4 182.5 67.05 187.9C69.87 193.5 75.14 199.1 84.19 204.7C103.4 216.6 131.1 224.1 165.9 232.7L168.2 233.3C199.2 241.2 234.9 250.3 261.1 266.5C275 275.1 287.9 286.7 295.9 302.7C304 318.1 305.1 337.5 302 357.8C295.1 393.2 269.4 416.3 237.5 428.4C221.4 434.6 203.3 438.2 184 439.4V488C184 501.3 173.3 512 160 512C146.7 512 136 501.3 136 488V438.3C132.7 437.9 129.4 437.5 126.1 437.1L125.1 437C101.1 433.4 57.02 423.2 30.25 411.3C18.14 405.9 12.69 391.7 18.07 379.6C23.45 367.5 37.64 362 49.75 367.4C70.96 376.8 110.2 386.2 132.8 389.5C168.4 394.5 198.8 391.8 220.4 383.6C241.5 375.5 252.1 363.3 254.9 348.7C257.2 336.1 255.6 329.5 252.9 324.1C250.1 318.5 244.9 312.9 235.8 307.3C216.6 295.4 188 287.9 154.1 279.3L151.8 278.7C120.8 270.8 85.09 261.7 58.92 245.5C44.98 236.9 32.13 225.3 24.12 209.3C15.96 193 14.03 174.5 17.98 154.2C23.46 125.1 38.71 105.6 59.54 92.39C79.54 79.68 103.5 74.2 126.7 72.32C129.8 72.07 132.9 71.88 136 71.74V24C136 10.75 146.7 0 160 0C173.3 0 184 10.75 184 24L184 73.46z"
+                                fill="#005CC4"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="flex: 1; flex-direction: row; justify-content: space-between;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n"
+                          style="flex: 1; padding-right: 8px;"
+                        >
+                          <div
+                            class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Fast Add
+                          </div>
+                          <div
+                            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Connect your account through Plaid in just a few steps.
+                          </div>
+                        </div>
+                        <div
+                          class="css-view-1dbjc4n r-justifyContent-1777fci"
+                        >
+                          <svg
+                            height="16"
+                            tabindex="-1"
+                            viewBox="0 0 320 512"
+                            width="16"
+                          >
+                            <path
+                              d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                              fill="#005CC4"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="css-view-1dbjc4n r-borderColor-1chmsoz r-borderRadius-1xfd6ze r-borderWidth-rs99b7 r-cursor-1loqt21 r-marginBottom-5oul0u r-padding-nsbfu8 r-touchAction-1otgn73"
+                    data-testid="list-item"
+                    tabindex="0"
+                  >
+                    <div
+                      class="css-view-1dbjc4n r-alignItems-1awozwy"
+                      style="flex-direction: row;"
+                    >
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="padding-right: 16px;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                          data-testid="BubbleIcon"
+                          style="background-color: rgb(219, 242, 255); height: 40px; width: 40px;"
+                        >
+                          <div
+                            class="css-view-1dbjc4n r-transform-10xaksk"
+                          >
+                            <svg
+                              height="16"
+                              tabindex="-1"
+                              viewBox="0 0 320 512"
+                              width="16"
+                            >
+                              <path
+                                d="M184 73.46C211.3 76.26 236.8 81.56 255.5 85.98C268.4 89.03 276.4 101.1 273.4 114.9C270.3 127.8 257.4 135.7 244.5 132.7C213.7 125.4 168.9 117 130.6 120.2C111.6 121.7 96.18 125.1 85.27 132.9C75.19 139.3 67.98 148.5 65.09 163.3C62.82 175 64.4 182.5 67.05 187.9C69.87 193.5 75.14 199.1 84.19 204.7C103.4 216.6 131.1 224.1 165.9 232.7L168.2 233.3C199.2 241.2 234.9 250.3 261.1 266.5C275 275.1 287.9 286.7 295.9 302.7C304 318.1 305.1 337.5 302 357.8C295.1 393.2 269.4 416.3 237.5 428.4C221.4 434.6 203.3 438.2 184 439.4V488C184 501.3 173.3 512 160 512C146.7 512 136 501.3 136 488V438.3C132.7 437.9 129.4 437.5 126.1 437.1L125.1 437C101.1 433.4 57.02 423.2 30.25 411.3C18.14 405.9 12.69 391.7 18.07 379.6C23.45 367.5 37.64 362 49.75 367.4C70.96 376.8 110.2 386.2 132.8 389.5C168.4 394.5 198.8 391.8 220.4 383.6C241.5 375.5 252.1 363.3 254.9 348.7C257.2 336.1 255.6 329.5 252.9 324.1C250.1 318.5 244.9 312.9 235.8 307.3C216.6 295.4 188 287.9 154.1 279.3L151.8 278.7C120.8 270.8 85.09 261.7 58.92 245.5C44.98 236.9 32.13 225.3 24.12 209.3C15.96 193 14.03 174.5 17.98 154.2C23.46 125.1 38.71 105.6 59.54 92.39C79.54 79.68 103.5 74.2 126.7 72.32C129.8 72.07 132.9 71.88 136 71.74V24C136 10.75 146.7 0 160 0C173.3 0 184 10.75 184 24L184 73.46z"
+                                fill="#005CC4"
+                              />
+                            </svg>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        class="css-view-1dbjc4n"
+                        style="flex: 1; flex-direction: row; justify-content: space-between;"
+                      >
+                        <div
+                          class="css-view-1dbjc4n"
+                          style="flex: 1; padding-right: 8px;"
+                        >
+                          <div
+                            class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Manual Add
+                          </div>
+                          <div
+                            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                            data-testid="P3Component"
+                            dir="auto"
+                            style="margin-top: 0px; margin-bottom: 0px;"
+                          >
+                            Connect your account with routing and account numbers
+                          </div>
+                        </div>
+                        <div
+                          class="css-view-1dbjc4n r-justifyContent-1777fci"
+                        >
+                          <svg
+                            height="16"
+                            tabindex="-1"
+                            viewBox="0 0 320 512"
+                            width="16"
+                          >
+                            <path
+                              d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                              fill="#005CC4"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+            role="main"
+          >
+            <div
+              class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+            >
+              <div
+                class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+              >
+                <i
+                  class="fas fa-graduation-cap f-headline lh-title purple"
+                />
+              </div>
+            </div>
+            <div
+              class="pa5 first-child-br2 first-child-br--top"
+            >
+              <h4
+                class="mb2"
+              >
+                Boost your financial literacy
+              </h4>
+              <div
+                class="light-ink lh-copy f7"
+              >
+                <p
+                  class="mb0"
+                >
+                  Watch 2–4 minute videos, designed to help you improve your financial health.
+                </p>
+              </div>
+            </div>
+            <div
+              class="ph5 pb5"
+            >
+              <a
+                class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+                data-to="https://www.missionlane.com/card/education/home"
+              >
+                Start learning
+                <svg
+                  height="16"
+                  tabindex="-1"
+                  viewBox="0 0 320 512"
+                  width="16"
+                >
+                  <path
+                    d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                    fill="#005CC4"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div
+            class="mt5"
+          >
+            <h4
+              aria-level="4"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H4Component"
+              dir="auto"
+              role="heading"
+            >
+              How can we help?
+            </h4>
+            <div
+              class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+              role="main"
+            >
+              <div
+                class="pa5 first-child-br2 first-child-br--top pa5"
+              >
+                <ul
+                  class="list sans-serif fw5 f6  pa0 mv0"
+                >
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pb3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us"
+                      target="_blank"
+                    >
+                      Help Center FAQ
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <a
+                      class="ink link f7 pv3 b flex justify-between items-center"
+                      href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+                      target="_blank"
+                    >
+                      Send us a message
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li
+                    class="ink bb b--ink-10 bw1 react-shared__dashli"
+                  >
+                    <div
+                      class="flex justify-between items-center"
+                    >
+                      <a
+                        class="f7 ink pv3 b link sans-serif"
+                        href="tel:+1-855-790-8860"
+                      >
+                        Call support: 
+                        <span
+                          class="blue hover-indigo"
+                        >
+                          855-790-8860
+                        </span>
+                      </a>
+                      <svg
+                        height="16"
+                        tabindex="-1"
+                        viewBox="0 0 320 512"
+                        width="16"
+                      >
+                        <path
+                          d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                          fill="#005CC4"
+                        />
+                      </svg>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

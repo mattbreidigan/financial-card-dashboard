@@ -1,0 +1,27 @@
+.make-payment-page-body {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.make-payment-page-body .upcoming-payments-container {
+  width: 26rem;
+  min-width: 20rem;
+  display: flex;
+  flex-flow: column;
+  gap: 2rem;
+}
+
+@media only screen and (max-width: 834px) {
+  .make-payment-page-body {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .make-payment-page-body .upcoming-payments-container {
+    width: 100%;
+    gap: 1rem;
+  }
+}

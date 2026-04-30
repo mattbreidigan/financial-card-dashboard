@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PlaidModal /> renders correctly 1`] = `
+<div
+  class="modal__content"
+  data-testid="modal-client-id"
+>
+  <p
+    class="mb3 modal__title"
+  >
+    Easily link your bank with Plaid.
+  </p>
+  <div
+    class="flex justify-center mb3"
+  >
+    <img
+      alt=""
+      class="w-70 w-100-ns"
+      src="plaidStart.svg"
+    />
+  </div>
+  <p
+    class="mt0 mb3"
+  >
+    We use Plaid to securely connect your bank account to your Mission Lane account.
+  </p>
+  <p
+    class="mt0 mb3"
+  >
+    By linking your bank account through Plaid, you allow us to receive information from Plaid and send you other offerings to support your financial journey.
+  </p>
+  <button
+    class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2 w-100 w-auto-l fr"
+  >
+    Take me to Plaid
+  </button>
+</div>
+`;

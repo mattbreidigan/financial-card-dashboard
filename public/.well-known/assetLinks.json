@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.lcard_app",
+    "sha256_cert_fingerprints":
+    ["C2:4C:CA:21:20:AA:26:D8:3A:CA:47:58:33:B5:70:86:4E:BD:54:70:64:33:EF:E1:F3:99:1F:49:AD:4A:0D:70"]
+  }
+}]

@@ -1,0 +1,65 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GeneralFallbackFull renders correctly 1`] = `
+<DocumentFragment>
+  <div
+    class="bg-white pa6-l pa4 mt4-l"
+  >
+    <div
+      class="flex-l"
+    >
+      <img
+        alt="error"
+        class="db ml-auto mr-auto mb4"
+        src="CableGuy.svg"
+      />
+      <div
+        class="w-45-l"
+      >
+        <div
+          class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7 r-marginVertical-usiww2"
+          data-testid="P1Component"
+          dir="auto"
+        >
+          We’re having trouble showing you this information. Please try again in a bit or 
+          <a
+            class="link blue hover-indigo"
+            href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new?ticket_form_id=328167"
+            rel="noreferrer"
+            target="_blank"
+          >
+            contact us
+          </a>
+           if you need help now.
+        </div>
+        <div
+          class="mt5 w-25-l"
+        >
+          <div
+            class="css-view-1dbjc4n"
+            data-testid="ButtonComponent"
+            style="transform: scale(1);"
+          >
+            <div
+              aria-label="Back"
+              class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-372a9d r-borderRadius-zyh35k r-cursor-1loqt21 r-flexDirection-18u37iz r-height-1sn7ly2 r-justifyContent-1777fci r-paddingHorizontal-1p02zvt r-paddingVertical-1yzf0co r-touchAction-1otgn73"
+              role="button"
+              tabindex="0"
+            >
+              <h5
+                aria-level="5"
+                class="css-reset-4rbku5 css-text-901oao r-color-jwli3a r-display-6koalj r-fontFamily-psh8vq r-fontSize-1i10wst r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H5Component"
+                dir="auto"
+                role="heading"
+              >
+                Back
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

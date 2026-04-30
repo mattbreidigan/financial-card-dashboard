@@ -1,0 +1,6 @@
+__mocks__
+__snapshots__
+cypress
+node_modules
+json-server
+public

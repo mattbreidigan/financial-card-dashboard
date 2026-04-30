@@ -1,0 +1,307 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<DefaultDashboard /> default values match snapshot 1`] = `
+<div>
+  <div
+    class="flex-l flex-row-l w-100 ph3 ph0-l flex flex-column flex-wrap"
+  >
+    <div
+      class="w-50-l pr3-l mw-100 mb5 mv4-l"
+    >
+      <div
+        class="flex bg-white sans-serif box-shadow-3 outline-0 br2"
+        role="main"
+      >
+        <div
+          class="flex flex-column w-100"
+        >
+          <div
+            class="pa5 first-child-br2 first-child-br--top"
+          >
+            <div
+              class="flex items-center pb3"
+            >
+              <h4
+                aria-level="4"
+                class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H4Component"
+                dir="auto"
+                role="heading"
+              >
+                Visa
+              </h4>
+              <h4
+                aria-level="4"
+                class="css-reset-4rbku5 css-text-901oao r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H4Component"
+                dir="auto"
+                role="heading"
+                style="color: rgb(0, 116, 89);"
+              >
+                 (...
+                1234
+                )
+              </h4>
+            </div>
+            <div
+              class="flex items-end justify-between w-100 pb4"
+            >
+              <div
+                class="flex flex-column"
+              >
+                <h2
+                  aria-level="2"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1x35g6 r-letterSpacing-icto9i r-lineHeight-37tt59"
+                  data-testid="H2Component"
+                  dir="auto"
+                  role="heading"
+                >
+                  $20.00
+                </h2>
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                  data-testid="P2Component"
+                  dir="auto"
+                  style="margin: 0px 0px 0px 0px;"
+                >
+                  Current balance
+                </div>
+              </div>
+              <div
+                class="flex flex-column tr"
+              >
+                <h3
+                  aria-level="3"
+                  class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                  data-testid="H3Component"
+                  dir="auto"
+                  role="heading"
+                >
+                  $10.00
+                </h3>
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                  data-testid="P2Component"
+                  dir="auto"
+                  style="margin: 0px 0px 0px 0px;"
+                >
+                  Available credit
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex justify-end"
+            >
+              <div
+                class="css-cursor-18t94o4 css-text-901oao r-color-1vmcvc6 r-cursor-1loqt21"
+                data-testid="LinkComponent"
+                dir="auto"
+                role="link"
+                style="text-decoration: none;"
+                tabindex="0"
+              >
+                <span
+                  class="css-text-901oao css-textHasAncestor-16my406 r-color-1vmcvc6 r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                  data-testid="P3Component"
+                >
+                  <div
+                    class="inline-flex items-center"
+                  >
+                    Account details
+                    <div
+                      class="css-view-1dbjc4n r-display-xoduu5"
+                      style="height: 4px; width: 4px;"
+                    />
+                    <svg
+                      height="16"
+                      tabindex="-1"
+                      viewBox="0 0 320 512"
+                      width="16"
+                    >
+                      <path
+                        d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                        fill="#005CC4"
+                      />
+                    </svg>
+                  </div>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="w-50-l pl3-l mb5 mt4-l"
+    >
+      PaymentKard
+    </div>
+    <div
+      class="w-50-l pr3-l mw-100 mb5"
+    >
+      RecentActivity
+      CashFlowUnderwritingExperience
+    </div>
+    <div
+      class="w-50-l pl3-l"
+    >
+      <div
+        class="mt5-l mt3 bg-white sans-serif box-shadow-3 outline-0 br2"
+        role="main"
+      >
+        <div
+          class="px0 pt5 first-child-br2 first-child-br--top bg-washed-purple tc pt6 overflow-hidden"
+        >
+          <div
+            class="b--light-purple ba bw5 w5 h5 br-pill dib v-mid flex center items-center justify-center nt7 nb6"
+          >
+            <i
+              class="fas fa-graduation-cap f-headline lh-title purple"
+            />
+          </div>
+        </div>
+        <div
+          class="pa5 first-child-br2 first-child-br--top"
+        >
+          <h4
+            class="mb2"
+          >
+            Boost your financial literacy
+          </h4>
+          <div
+            class="light-ink lh-copy f7"
+          >
+            <p
+              class="mb0"
+            >
+              Watch 2–4 minute videos, designed to help you improve your financial health.
+            </p>
+          </div>
+        </div>
+        <div
+          class="ph5 pb5"
+        >
+          <a
+            class="flex items-center tp-all td-1 pv2 pointer link blue hover-indigo sans-serif"
+            data-to="https://www.missionlane.com/card/education/home"
+          >
+            Start learning
+            <svg
+              height="16"
+              tabindex="-1"
+              viewBox="0 0 320 512"
+              width="16"
+            >
+              <path
+                d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                fill="#005CC4"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div
+        class="mt5"
+      >
+        <h4
+          aria-level="4"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+          data-testid="H4Component"
+          dir="auto"
+          role="heading"
+        >
+          How can we help?
+        </h4>
+        <div
+          class="mt3 mb5 bg-white sans-serif box-shadow-3 outline-0 br2"
+          role="main"
+        >
+          <div
+            class="pa5 first-child-br2 first-child-br--top pa5"
+          >
+            <ul
+              class="list sans-serif fw5 f6  pa0 mv0"
+            >
+              <li
+                class="ink bb b--ink-10 bw1 react-shared__dashli"
+              >
+                <a
+                  class="ink link f7 pb3 b flex justify-between items-center"
+                  href="https://missionlane1604676644.zendesk.com/hc/en-us"
+                  target="_blank"
+                >
+                  Help Center FAQ
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 320 512"
+                    width="16"
+                  >
+                    <path
+                      d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                      fill="#005CC4"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li
+                class="ink bb b--ink-10 bw1 react-shared__dashli"
+              >
+                <a
+                  class="ink link f7 pv3 b flex justify-between items-center"
+                  href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new"
+                  target="_blank"
+                >
+                  Send us a message
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 320 512"
+                    width="16"
+                  >
+                    <path
+                      d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                      fill="#005CC4"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li
+                class="ink bb b--ink-10 bw1 react-shared__dashli"
+              >
+                <div
+                  class="flex justify-between items-center"
+                >
+                  <a
+                    class="f7 ink pv3 b link sans-serif"
+                    href="tel:+1-855-790-8860"
+                  >
+                    Call support:
+                     
+                    <span
+                      class="blue hover-indigo"
+                    >
+                      855-790-8860
+                    </span>
+                  </a>
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 320 512"
+                    width="16"
+                  >
+                    <path
+                      d="M113.3 47.41l183.1 191.1c4.469 4.625 6.688 10.62 6.688 16.59s-2.219 11.97-6.688 16.59l-183.1 191.1c-9.152 9.594-24.34 9.906-33.9 .7187c-9.625-9.125-9.938-24.38-.7187-33.91l168-175.4L78.71 80.6c-9.219-9.5-8.906-24.78 .7187-33.91C88.99 37.5 104.2 37.82 113.3 47.41z"
+                      fill="#005CC4"
+                    />
+                  </svg>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

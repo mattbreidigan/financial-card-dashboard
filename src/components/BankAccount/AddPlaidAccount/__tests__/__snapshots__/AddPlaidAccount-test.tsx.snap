@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AddPlaidAccount /> renders correctly 1`] = `
+<DocumentFragment>
+  <div>
+    <div />
+    <li
+      class="bb bg-washed-haze b--ink-20 last-child-bb-none fw5 sibling-bt--red sans-serif relative pointer blue hover-indigo tp-all td-1"
+      id="plaidAddAccount"
+      selectable="true"
+    >
+      <div
+        class="pa3 outline-0 flex items-center"
+        role="button"
+        tabindex="0"
+      >
+        <i
+          class="far fa-plus mr2 link"
+        />
+        Add a bank through Plaid (recommended)
+      </div>
+    </li>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,6 @@
+/* This styling is to override the compass-ui button padding that is 
+  causing unwanted text wrapping on a small screen */
+.cfu-plaid-button-container div[role='button'] {
+  padding-left: 10px;
+  padding-right: 10px;
+}

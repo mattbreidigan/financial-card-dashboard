@@ -1,0 +1,71 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentLinkButton /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0"
+  >
+    <div
+      class="flex"
+    >
+      <div
+        class="css-view-1dbjc4n"
+        data-testid="ButtonComponent"
+        style="transform: scale(1);"
+      >
+        <div
+          aria-label="Make Payment"
+          class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-372a9d r-borderRadius-zyh35k r-cursor-1loqt21 r-flexDirection-18u37iz r-height-1sn7ly2 r-justifyContent-1777fci r-paddingHorizontal-1p02zvt r-paddingVertical-1yzf0co r-touchAction-1otgn73"
+          role="button"
+          tabindex="0"
+        >
+          <h5
+            aria-level="5"
+            class="css-reset-4rbku5 css-text-901oao r-color-jwli3a r-display-6koalj r-fontFamily-psh8vq r-fontSize-1i10wst r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H5Component"
+            dir="auto"
+            role="heading"
+          >
+            Make Payment
+          </h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<PaymentLinkButton /> should have sane defaults with katabat 1`] = `
+<DocumentFragment>
+  <div
+    class="pa5 first-child-br2 first-child-br--top pt0"
+  >
+    <div
+      class="flex"
+    >
+      <div
+        class="css-view-1dbjc4n"
+        data-testid="ButtonComponent"
+        style="transform: scale(1);"
+      >
+        <div
+          aria-label="Payment Plans"
+          class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-backgroundColor-372a9d r-borderRadius-zyh35k r-cursor-1loqt21 r-flexDirection-18u37iz r-height-1sn7ly2 r-justifyContent-1777fci r-paddingHorizontal-1p02zvt r-paddingVertical-1yzf0co r-touchAction-1otgn73"
+          role="button"
+          tabindex="0"
+        >
+          <h5
+            aria-level="5"
+            class="css-reset-4rbku5 css-text-901oao r-color-jwli3a r-display-6koalj r-fontFamily-psh8vq r-fontSize-1i10wst r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H5Component"
+            dir="auto"
+            role="heading"
+          >
+            Payment Plans
+          </h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

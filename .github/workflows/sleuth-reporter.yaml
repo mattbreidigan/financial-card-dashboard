@@ -1,0 +1,10 @@
+name: sleuth-reporter
+on:
+  push:
+    branches:
+      - main
+jobs:
+  sleuth-reporter:
+    name: sleuth-reporter
+    uses: missionlane/sleuth-deployments-reporter/.github/workflows/sleuth-reporter.yaml@main
+    secrets: inherit

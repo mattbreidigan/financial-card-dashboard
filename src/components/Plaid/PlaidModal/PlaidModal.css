@@ -1,0 +1,37 @@
+.plaid-modal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: transparent;
+  box-shadow: none;
+  pointer-events: auto;
+}
+
+.modal__content {
+  position: relative;
+  display: block;
+  width: 25%;
+  min-width: 300px;
+  margin: 10px auto;
+  border-radius: 5px;
+  padding: 0 2.5rem 1.5rem 2.5rem;
+  background-color: #fff;
+  align-self: center;
+  box-shadow: 0 12px 25px 0 rgba(199, 175, 189, 0.25);
+}
+
+@media (min-width: 640px) {
+  .modal__content {
+    min-width: 400px;
+  }
+}
+
+.modal__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: black;
+}
+
+.modal__content img {
+  max-width: 350px;
+}

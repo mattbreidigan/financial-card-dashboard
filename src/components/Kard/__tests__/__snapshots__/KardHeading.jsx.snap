@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<KardHeading /> should accept className 1`] = `
+<DocumentFragment>
+  <h4
+    class="mb2 bar"
+  >
+    foo
+  </h4>
+</DocumentFragment>
+`;
+
+exports[`<KardHeading /> should render children 1`] = `
+<DocumentFragment>
+  <h4
+    class="mb2"
+  >
+    foo
+  </h4>
+</DocumentFragment>
+`;

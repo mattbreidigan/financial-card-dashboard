@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<RecentActivityV2 /> Should have three transactions 1`] = `
+<div>
+  <div
+    class="bg-white sans-serif box-shadow-3 outline-0 br2"
+    role="main"
+  >
+    <div
+      class="ph5 pt5 first-child-br2 first-child-br--top flex justify-between items-start"
+    >
+      <h4
+        aria-level="4"
+        class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+        data-testid="H4Component"
+        dir="auto"
+        role="heading"
+      >
+        Recent activity
+      </h4>
+      <div
+        class="pt1-l"
+      >
+        TrackingLink
+      </div>
+    </div>
+    <div
+      class="pa5 first-child-br2 first-child-br--top nested-list-reset"
+    >
+      TransactionList
+    </div>
+    <div
+      class="ph5 pb5"
+    >
+      <div
+        class="flex flex-wrap justify-end nt4 nb2"
+      >
+        TrackingLink
+      </div>
+    </div>
+    <div />
+    <div />
+  </div>
+</div>
+`;

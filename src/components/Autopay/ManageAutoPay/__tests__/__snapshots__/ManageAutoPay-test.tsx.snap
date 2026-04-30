@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ManageAutoPay /> should not display next payment date when new and pre-mailed 1`] = `
+<DocumentFragment>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+      </div>
+    </div>
+  </header>
+  <div
+    class="pa6 tc"
+  >
+    <div
+      class="ink sans-serif fw4"
+    >
+      Loading...
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<ManageAutoPay /> should render 1`] = `
+<DocumentFragment>
+  <header
+    class="ph5 ph3-l pv3 bg-pine"
+  >
+    <div
+      class="flex justify-between mw8 center relative"
+    >
+      <div
+        class="flex flex-column"
+      >
+        <h1
+          aria-level="1"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1ui5ee8 r-letterSpacing-16krg75 r-lineHeight-nwxazl"
+          data-testid="H1Component"
+          dir="auto"
+          role="heading"
+        >
+          <a
+            class="db"
+            href="/"
+          >
+            <img
+              alt="Mission Lane Logo"
+              src="missionLaneLogo.svg"
+              style="width: 100px;"
+            />
+          </a>
+        </h1>
+      </div>
+    </div>
+  </header>
+  <div
+    class="pa6 tc"
+  >
+    <div
+      class="ink sans-serif fw4"
+    >
+      Loading...
+    </div>
+  </div>
+</DocumentFragment>
+`;

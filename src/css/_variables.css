@@ -1,0 +1,22 @@
+:root {
+  --bold: 'Suisse-Bold';
+  --semi-bold: 'Suisse-Semibold';
+  --book: 'Suisse-Book';
+  --monospace: 'Suisse-Mono';
+
+  --ink: #122c26;
+  --ink-light: #677370;
+  --indigo: #032c68;
+  --haze-lightest: #f9f8f7;
+  --grey-lightest: #d6dad7;
+  --grey-washed: #ececec;
+  --green: #007459;
+  --green-light: #60cda9;
+  --green-washed: #d9f2e8;
+  --pine: #072d26;
+  --blue: #005cc4;
+  --red: #b50b13;
+  --red-light: #cb545a;
+  --yellow-light: #f7d479;
+  --mustard: #8f5907;
+}

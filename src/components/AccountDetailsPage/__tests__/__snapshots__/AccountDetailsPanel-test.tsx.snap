@@ -1,0 +1,55 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<AccountDetailsPanel /> should have sane defaults 1`] = `
+<div>
+  <div>
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      foo bar
+    </h4>
+    <div
+      class="css-view-1dbjc4n"
+      style="height: 32px; width: 32px;"
+    />
+    <div>
+      lorem ipsem
+    </div>
+    <div
+      class="css-view-1dbjc4n"
+      style="height: 8px; width: 8px;"
+    />
+  </div>
+</div>
+`;
+
+exports[`<AccountDetailsPanel /> should work without an icon 1`] = `
+<div>
+  <div>
+    <h4
+      aria-level="4"
+      class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+      data-testid="H4Component"
+      dir="auto"
+      role="heading"
+    >
+      foo bar
+    </h4>
+    <div
+      class="css-view-1dbjc4n"
+      style="height: 32px; width: 32px;"
+    />
+    <div>
+      lorem ipsem
+    </div>
+    <div
+      class="css-view-1dbjc4n"
+      style="height: 8px; width: 8px;"
+    />
+  </div>
+</div>
+`;

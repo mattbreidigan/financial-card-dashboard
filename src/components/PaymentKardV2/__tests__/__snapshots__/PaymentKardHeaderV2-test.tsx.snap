@@ -1,0 +1,181 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PaymentKardHeaderV2 /> Should render PaymentKardHeaderV2 with Past due 1`] = `
+<div>
+  <div
+    class="ph5 pt5 first-child-br2 first-child-br--top react-shared__kardheader"
+    id="payment-kard-header"
+  >
+    <div
+      class=" flex flex-column"
+    >
+      <div
+        class="pb2"
+        data-testid="CurrentBill"
+      >
+        <h4
+          aria-level="4"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+          data-testid="H4Component"
+          dir="auto"
+          role="heading"
+        >
+          Current bill
+        </h4>
+      </div>
+      <div
+        class="pb2"
+      >
+        <div>
+          <div
+            class=" dn-ns"
+          >
+            <h2
+              aria-level="2"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1x35g6 r-letterSpacing-icto9i r-lineHeight-37tt59"
+              data-testid="H2Component"
+              dir="auto"
+              role="heading"
+            >
+              You are $25.00 Past Due
+            </h2>
+          </div>
+          <div
+            class="dn db-m db-l"
+          >
+            <h3
+              aria-level="3"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H3Component"
+              dir="auto"
+              role="heading"
+            >
+              You are $25.00 Past Due
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardHeaderV2 /> Should render PaymentKardHeaderV2 with minimum 1`] = `
+<div>
+  <div
+    class="ph5 pt5 first-child-br2 first-child-br--top react-shared__kardheader"
+    id="payment-kard-header"
+  >
+    <div
+      class=" flex flex-column"
+    >
+      <div
+        class="pb2"
+        data-testid="CurrentBill"
+      >
+        <h4
+          aria-level="4"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+          data-testid="H4Component"
+          dir="auto"
+          role="heading"
+        >
+          Current bill
+        </h4>
+      </div>
+      <div
+        class="pb2"
+      >
+        <div>
+          <div
+            class=" dn-ns"
+          >
+            <h2
+              aria-level="2"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1x35g6 r-letterSpacing-icto9i r-lineHeight-37tt59"
+              data-testid="H2Component"
+              dir="auto"
+              role="heading"
+            >
+              $10.50 Minimum
+            </h2>
+          </div>
+          <div
+            class="dn db-m db-l"
+          >
+            <h3
+              aria-level="3"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H3Component"
+              dir="auto"
+              role="heading"
+            >
+              $10.50 Minimum
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<PaymentKardHeaderV2 /> Should render PaymentKardHeaderV2 with no miminum 1`] = `
+<div>
+  <div
+    class="ph5 pt5 first-child-br2 first-child-br--top react-shared__kardheader"
+    id="payment-kard-header"
+  >
+    <div
+      class=" flex flex-column"
+    >
+      <div
+        class="pb2"
+        data-testid="CurrentBill"
+      >
+        <h4
+          aria-level="4"
+          class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+          data-testid="H4Component"
+          dir="auto"
+          role="heading"
+        >
+          Current bill
+        </h4>
+      </div>
+      <div
+        class="pb2"
+      >
+        <div>
+          <div
+            class=" dn-ns"
+          >
+            <h2
+              aria-level="2"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-1x35g6 r-letterSpacing-icto9i r-lineHeight-37tt59"
+              data-testid="H2Component"
+              dir="auto"
+              role="heading"
+            >
+              No minimum payment due
+            </h2>
+          </div>
+          <div
+            class="dn db-m db-l"
+          >
+            <h3
+              aria-level="3"
+              class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+              data-testid="H3Component"
+              dir="auto"
+              role="heading"
+            >
+              No minimum payment due
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

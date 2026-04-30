@@ -1,0 +1,16 @@
+{
+  "check-eligibility": {
+    "isEligible": true
+  },
+  "check-toutability": {
+    "isToutable": true
+  },
+  "update": {
+    "income": 999,
+    "expenses": 999,
+    "incomeCaptureChannel": "web"
+  },
+  "password_change": {
+    "password": "hello1"
+  }
+}

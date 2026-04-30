@@ -1,0 +1,28 @@
+.lh-select {
+  line-height: 2rem;
+}
+
+.downArrow::after {
+  content: '▾';
+  font-family: 'SSStandard';
+  font-size: 9px;
+  line-height: 2rem;
+  position: absolute;
+  right: 5px;
+  top: 2px;
+  z-index: 0;
+  opacity: 0.6;
+}
+
+.downArrowPaymentFormStyle::after {
+  content: '▾';
+  font-size: 18px;
+  line-height: 3rem;
+  position: absolute;
+  right: 20px;
+  padding-left: 17px;
+  z-index: 0;
+  opacity: 0.6;
+  top: 2px;
+  pointer-events: none;
+}

@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Select /> should render children 1`] = `
+<DocumentFragment>
+  <div
+    class="downArrowPaymentFormStyle relative"
+  >
+    <select
+      class="ink ba br1 b--ink-20 input-reset pl2 pv2 pr3 lh-select bg-white w-100 sans-serif outline-0 bw1 focus-b--blue"
+    >
+      <option
+        value="bar"
+      >
+        baz
+      </option>
+    </select>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<Select /> should render placeholder 1`] = `
+<DocumentFragment>
+  <div
+    class="downArrowPaymentFormStyle relative"
+  >
+    <select
+      class="ink ba br1 b--ink-20 input-reset pl2 pv2 pr3 lh-select bg-white w-100 sans-serif outline-0 bw1 focus-b--blue"
+    >
+      <option
+        disabled=""
+        value=""
+      >
+        foo
+      </option>
+    </select>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<Select /> should render sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="downArrowPaymentFormStyle relative"
+  >
+    <select
+      class="ink ba br1 b--ink-20 input-reset pl2 pv2 pr3 lh-select bg-white w-100 sans-serif outline-0 bw1 focus-b--blue"
+    />
+  </div>
+</DocumentFragment>
+`;

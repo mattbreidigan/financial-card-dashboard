@@ -1,0 +1,17 @@
+{
+  "name": "Untitled GraphQL Schema",
+  "schemaPath": "./src/graphql/schema.json",
+  "extensions": {
+    "endpoints": {
+      "Default GraphQL Endpoint": {
+        "url": "https://cc-api-orc-apollo.internal.gcp.missionlane-staging.com/graphql",
+        "headers": {
+          "Accept": "application/json",
+          "requester-id": "20000000009",
+          "role": "customer"
+        },
+        "introspect": true
+      }
+    }
+  }
+}

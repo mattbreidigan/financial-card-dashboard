@@ -1,0 +1,573 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ScheduledPaymentsV2 /> matches snapshot for empty upcoming payments 1`] = `
+<div>
+  <div>
+    <div
+      class="dn-ns db"
+    >
+      <div
+        class="flex justify-start"
+      >
+        <div
+          class="css-view-1dbjc4n"
+          data-testid="ButtonComponent"
+          style="transform: scale(1);"
+        >
+          <div
+            aria-label="Show scheduled payments (0)"
+            class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-z2wwpe r-cursor-1loqt21 r-flexDirection-18u37iz r-height-16l9doz r-justifyContent-1777fci r-paddingHorizontal-1pn2ns4 r-paddingVertical-5njf8e r-touchAction-1otgn73"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy"
+              style="flex-direction: row-reverse;"
+            >
+              <h5
+                aria-level="5"
+                class="css-reset-4rbku5 css-text-901oao r-color-1vmcvc6 r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H5Component"
+                dir="auto"
+                role="heading"
+                style="margin-top: 0px;"
+              >
+                Show scheduled payments (0)
+              </h5>
+              <svg
+                height="16"
+                style="margin-right: 6px;"
+                tabindex="-1"
+                viewBox="0 0 448 512"
+                width="16"
+              >
+                <path
+                  d="M432.6 209.3l-191.1 183.1C235.1 397.8 229.1 400 224 400s-11.97-2.219-16.59-6.688L15.41 209.3C5.814 200.2 5.502 184.1 14.69 175.4c9.125-9.625 24.38-9.938 33.91-.7187L224 342.8l175.4-168c9.5-9.219 24.78-8.906 33.91 .7187C442.5 184.1 442.2 200.2 432.6 209.3z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="db-ns dn"
+    >
+      <div
+        class="pa5-ns box-shadow-3-ns"
+      >
+        <div
+          class="mb3 db-ns dn"
+        >
+          <h4
+            aria-level="4"
+            class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H4Component"
+            dir="auto"
+            role="heading"
+          >
+            Scheduled Payments
+          </h4>
+        </div>
+        <div
+          aria-disabled="true"
+          class="css-view-1dbjc4n r-borderBottomColor-ordmqn r-borderBottomWidth-qklmqi r-paddingVertical-1yzf0co"
+          data-testid="list-item"
+          tabindex="-1"
+        >
+          <div
+            class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="padding-right: 16px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                data-testid="BubbleIcon"
+                style="background-color: rgb(238, 244, 242); height: 40px; width: 40px;"
+              >
+                <div
+                  class="css-view-1dbjc4n r-transform-10xaksk"
+                >
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 448 512"
+                    width="16"
+                  >
+                    <path
+                      d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                      fill="#677370"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n r-flexDirection-18u37iz"
+              style="flex: 1; justify-content: space-between;"
+            >
+              <div
+                class="css-view-1dbjc4n"
+                style="flex: 1; padding-right: 8px;"
+              >
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                >
+                  None
+                </div>
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="margin-top: 0px; margin-bottom: 0px;"
+                >
+                  You have no scheduled payments
+                </div>
+              </div>
+              <div
+                class="css-view-1dbjc4n"
+                style="align-items: flex-end;"
+              >
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="margin-top: 0px; margin-bottom: 0px;"
+                />
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="margin-top: 0px; margin-bottom: 0px;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<ScheduledPaymentsV2 /> matches snapshot for undefined payments 1`] = `
+<div>
+  <div>
+    <div
+      class="dn-ns db"
+    >
+      <div
+        class="flex justify-start"
+      >
+        <div
+          class="css-view-1dbjc4n"
+          data-testid="ButtonComponent"
+          style="transform: scale(1);"
+        >
+          <div
+            aria-label="Show scheduled payments (undefined)"
+            class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-z2wwpe r-cursor-1loqt21 r-flexDirection-18u37iz r-height-16l9doz r-justifyContent-1777fci r-paddingHorizontal-1pn2ns4 r-paddingVertical-5njf8e r-touchAction-1otgn73"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy"
+              style="flex-direction: row-reverse;"
+            >
+              <h5
+                aria-level="5"
+                class="css-reset-4rbku5 css-text-901oao r-color-1vmcvc6 r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H5Component"
+                dir="auto"
+                role="heading"
+                style="margin-top: 0px;"
+              >
+                Show scheduled payments (undefined)
+              </h5>
+              <svg
+                height="16"
+                style="margin-right: 6px;"
+                tabindex="-1"
+                viewBox="0 0 448 512"
+                width="16"
+              >
+                <path
+                  d="M432.6 209.3l-191.1 183.1C235.1 397.8 229.1 400 224 400s-11.97-2.219-16.59-6.688L15.41 209.3C5.814 200.2 5.502 184.1 14.69 175.4c9.125-9.625 24.38-9.938 33.91-.7187L224 342.8l175.4-168c9.5-9.219 24.78-8.906 33.91 .7187C442.5 184.1 442.2 200.2 432.6 209.3z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="db-ns dn"
+    >
+      <div
+        class="pa5-ns box-shadow-3-ns"
+      >
+        <div
+          class="mb3 db-ns dn"
+        >
+          <h4
+            aria-level="4"
+            class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H4Component"
+            dir="auto"
+            role="heading"
+          >
+            Scheduled Payments
+          </h4>
+        </div>
+        <div
+          aria-disabled="true"
+          class="css-view-1dbjc4n r-borderBottomColor-ordmqn r-borderBottomWidth-qklmqi r-paddingVertical-1yzf0co"
+          data-testid="list-item"
+          tabindex="-1"
+        >
+          <div
+            class="css-view-1dbjc4n r-alignItems-1awozwy r-flexDirection-18u37iz"
+          >
+            <div
+              class="css-view-1dbjc4n"
+              style="padding-right: 16px;"
+            >
+              <div
+                class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                data-testid="BubbleIcon"
+                style="background-color: rgb(238, 244, 242); height: 40px; width: 40px;"
+              >
+                <div
+                  class="css-view-1dbjc4n r-transform-10xaksk"
+                >
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 448 512"
+                    width="16"
+                  >
+                    <path
+                      d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                      fill="#677370"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div
+              class="css-view-1dbjc4n r-flexDirection-18u37iz"
+              style="flex: 1; justify-content: space-between;"
+            >
+              <div
+                class="css-view-1dbjc4n"
+                style="flex: 1; padding-right: 8px;"
+              >
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="font-weight: 600; margin-top: 0px; margin-bottom: 0px;"
+                >
+                  None
+                </div>
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="margin-top: 0px; margin-bottom: 0px;"
+                >
+                  You have no scheduled payments
+                </div>
+              </div>
+              <div
+                class="css-view-1dbjc4n"
+                style="align-items: flex-end;"
+              >
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="margin-top: 0px; margin-bottom: 0px;"
+                />
+                <div
+                  class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="margin-top: 0px; margin-bottom: 0px;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`<ScheduledPaymentsV2 /> matches snapshot with payments 1`] = `
+<div>
+  <div>
+    <div
+      class="dn-ns db"
+    >
+      <div
+        class="flex justify-start"
+      >
+        <div
+          class="css-view-1dbjc4n"
+          data-testid="ButtonComponent"
+          style="transform: scale(1);"
+        >
+          <div
+            aria-label="Show scheduled payments (2)"
+            class="css-cursor-18t94o4 css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-z2wwpe r-cursor-1loqt21 r-flexDirection-18u37iz r-height-16l9doz r-justifyContent-1777fci r-paddingHorizontal-1pn2ns4 r-paddingVertical-5njf8e r-touchAction-1otgn73"
+            role="button"
+            tabindex="0"
+          >
+            <div
+              class="css-view-1dbjc4n r-alignItems-1awozwy"
+              style="flex-direction: row-reverse;"
+            >
+              <h5
+                aria-level="5"
+                class="css-reset-4rbku5 css-text-901oao r-color-1vmcvc6 r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+                data-testid="H5Component"
+                dir="auto"
+                role="heading"
+                style="margin-top: 0px;"
+              >
+                Show scheduled payments (2)
+              </h5>
+              <svg
+                height="16"
+                style="margin-right: 6px;"
+                tabindex="-1"
+                viewBox="0 0 448 512"
+                width="16"
+              >
+                <path
+                  d="M432.6 209.3l-191.1 183.1C235.1 397.8 229.1 400 224 400s-11.97-2.219-16.59-6.688L15.41 209.3C5.814 200.2 5.502 184.1 14.69 175.4c9.125-9.625 24.38-9.938 33.91-.7187L224 342.8l175.4-168c9.5-9.219 24.78-8.906 33.91 .7187C442.5 184.1 442.2 200.2 432.6 209.3z"
+                  fill="#005CC4"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="db-ns dn"
+    >
+      <div
+        class="pa5-ns box-shadow-3-ns"
+      >
+        <div
+          class="mb3 db-ns dn"
+        >
+          <h4
+            aria-level="4"
+            class="css-reset-4rbku5 css-text-901oao r-color-1it6k6j r-display-6koalj r-fontFamily-psh8vq r-fontSize-ubezar r-letterSpacing-oxtfae r-lineHeight-135wba7"
+            data-testid="H4Component"
+            dir="auto"
+            role="heading"
+          >
+            Scheduled Payments
+          </h4>
+        </div>
+        <div
+          aria-disabled="true"
+          class="css-view-1dbjc4n r-borderBottomColor-ordmqn r-borderBottomWidth-qklmqi r-paddingVertical-1yzf0co"
+          data-testid="list-item"
+          tabindex="-1"
+        >
+          <div
+            class="flex items-center"
+          >
+            <div
+              class="pr3"
+            >
+              <div
+                class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                data-testid="BubbleIcon"
+                style="background-color: rgb(217, 242, 232); height: 40px; width: 40px;"
+              >
+                <div
+                  class="css-view-1dbjc4n r-transform-10xaksk"
+                >
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 448 512"
+                    width="16"
+                  >
+                    <path
+                      d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                      fill="#007459"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-auto justify-between"
+            >
+              <div>
+                <div
+                  class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="color: rgb(0, 116, 89);"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+                    data-testid="BComponent"
+                  >
+                    Card Payment
+                  </span>
+                </div>
+                <div
+                  class="pt1"
+                >
+                  <div
+                    class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                    dir="auto"
+                    style="color: rgb(83, 83, 83);"
+                  >
+                    Aug 3, 1514
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex flex-column items-end"
+              >
+                <div>
+                  <div
+                    class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                    dir="auto"
+                  >
+                    $984.88
+                  </div>
+                </div>
+                <div
+                  class="pt1"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          aria-disabled="true"
+          class="css-view-1dbjc4n r-borderBottomColor-ordmqn r-borderBottomWidth-qklmqi r-paddingVertical-1yzf0co"
+          data-testid="list-item"
+          tabindex="-1"
+        >
+          <div
+            class="flex items-center"
+          >
+            <div
+              class="pr3"
+            >
+              <div
+                class="css-view-1dbjc4n r-alignItems-1awozwy r-borderRadius-1tw7wh r-justifyContent-1777fci"
+                data-testid="BubbleIcon"
+                style="background-color: rgb(236, 236, 236); height: 40px; width: 40px;"
+              >
+                <div
+                  class="css-view-1dbjc4n r-transform-10xaksk"
+                >
+                  <svg
+                    height="16"
+                    tabindex="-1"
+                    viewBox="0 0 448 512"
+                    width="16"
+                  >
+                    <path
+                      d="M152 64H296V24C296 10.75 306.7 0 320 0C333.3 0 344 10.75 344 24V64H384C419.3 64 448 92.65 448 128V448C448 483.3 419.3 512 384 512H64C28.65 512 0 483.3 0 448V128C0 92.65 28.65 64 64 64H104V24C104 10.75 114.7 0 128 0C141.3 0 152 10.75 152 24V64zM48 248H128V192H48V248zM48 296V360H128V296H48zM176 296V360H272V296H176zM320 296V360H400V296H320zM400 192H320V248H400V192zM400 408H320V464H384C392.8 464 400 456.8 400 448V408zM272 408H176V464H272V408zM128 408H48V448C48 456.8 55.16 464 64 464H128V408zM272 192H176V248H272V192z"
+                      fill="#535353"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex flex-auto justify-between"
+            >
+              <div>
+                <div
+                  class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                  data-testid="P3Component"
+                  dir="auto"
+                >
+                  <span
+                    class="css-text-901oao css-textHasAncestor-16my406 r-fontFamily-1cejrvx"
+                    data-testid="BComponent"
+                  >
+                    Card Payment
+                  </span>
+                </div>
+                <div
+                  class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                  data-testid="P3Component"
+                  dir="auto"
+                  style="color: rgb(83, 83, 83);"
+                >
+                   (Pending)
+                </div>
+                <div
+                  class="pt1"
+                >
+                  <div
+                    class="css-text-901oao r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                    dir="auto"
+                    style="color: rgb(83, 83, 83);"
+                  >
+                    Aug 3, 1514
+                  </div>
+                </div>
+              </div>
+              <div
+                class="flex flex-column items-end"
+              >
+                <div>
+                  <div
+                    class="css-text-901oao r-color-1it6k6j r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+                    data-testid="P3Component"
+                    dir="auto"
+                  >
+                    $984.88
+                  </div>
+                </div>
+                <div
+                  class="pt1"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="mt3"
+        >
+          <div
+            class="css-text-901oao r-color-12go7fg r-fontFamily-1cb8vk7 r-fontSize-1b43r93 r-letterSpacing-oxtfae r-lineHeight-rjixqe r-marginVertical-zg41ew"
+            data-testid="P3Component"
+            dir="auto"
+          >
+            Payments can be canceled up until 11:59 p.m. ET one day before scheduled payment date.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

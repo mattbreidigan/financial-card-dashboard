@@ -1,0 +1,161 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<ReplacementDelayedContent /> should render ReplacementDelayedContent 1`] = `
+<DocumentFragment>
+  <div
+    class="ink mb5"
+  >
+    <h2
+      class="f4-half mt0 mb4"
+    >
+      Still waiting for your card?
+    </h2>
+    <div
+      class="fw1"
+    >
+      <div
+        class="tc pv3"
+      >
+        <img
+          alt="truck illustration"
+          src="truck.png"
+        />
+      </div>
+      <p>
+        It’s been 30 days since we issued your new credit card so it should’ve arrived by now.
+      </p>
+      <p>
+        We mailed it to:
+      </p>
+      <customeraddress />
+      <p>
+        If you haven’t received it, 
+        <a
+          class="ink link"
+          href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new?ticket_form_id=328167"
+        >
+          send us a message
+        </a>
+         or call our customer support team at 
+        <a
+          class="ink link link sans-serif"
+          href="tel:+1-855-790-8860"
+        >
+          <span
+            class="blue hover-indigo"
+          >
+            855-790-8860
+          </span>
+        </a>
+        .
+      </p>
+      <a
+        class="link"
+        href="/activate"
+      >
+        <button
+          class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2 w-100 w-auto-ns center db mt4"
+        >
+          Activate Card
+        </button>
+      </a>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<ReplacementMailedContent /> should render ReplacementMailedContent 1`] = `
+<DocumentFragment>
+  <div
+    class="ink mb5"
+  >
+    <h2
+      class="f4-half mt0 mb4"
+    >
+      Your card is on the way!
+    </h2>
+    <div
+      class="fw1"
+    >
+      <div
+        class="tc pv3"
+      >
+        <img
+          alt="truck illustration"
+          src="truck.png"
+        />
+      </div>
+      <p>
+        We’re mailing your credit card with activation instructions. It should arrive in 7-14 calendar days.
+      </p>
+      <p>
+        If your card was lost or stolen, your PIN for cash advances will remain the same. You can always 
+        <a
+          class="light-ink"
+          href="/modify-pin"
+        >
+          change your PIN
+        </a>
+         if you'd like a new one.
+      </p>
+      <p>
+        We’re mailing your card to:
+      </p>
+      <customeraddress />
+      <a
+        class="link"
+        href="/activate"
+      >
+        <button
+          class="f7 sans-serif dib ba bw2 fw7 lh-copy br-pill no-underline active-scale-95 tp-all td-1 white b--blue bg-blue hover-bg-indigo hover-b--indigo ph4 pv2 w-100 w-auto-ns center db mt4"
+        >
+          Activate Card
+        </button>
+      </a>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`<ReplacementReturnedContent /> should render ReplacementReturnedContent 1`] = `
+<DocumentFragment>
+  <div
+    class="ink mb5"
+  >
+    <h2
+      class="f4-half mt0 mb4"
+    >
+      We couldn’t deliver your card
+    </h2>
+    <div
+      class="fw1"
+    >
+      <p>
+        Your card was sent back. Please 
+        <a
+          class="ink link"
+          href="https://missionlane1604676644.zendesk.com/hc/en-us/requests/new?ticket_form_id=328167"
+        >
+          send us a message
+        </a>
+         or call our customer support team at 
+        <a
+          class="ink link link sans-serif"
+          href="tel:+1-855-790-8860"
+        >
+          <span
+            class="blue hover-indigo"
+          >
+            855-790-8860
+          </span>
+        </a>
+        .
+      </p>
+      <p>
+        We mailed it to:
+      </p>
+      <customeraddress />
+    </div>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<PrivacyPolicyUpdateBanner /> renders 1`] = `
+<DocumentFragment>
+  <div
+    class="tc pv3 bg-white sans-serif"
+  >
+    Please review updates to our 
+    <a
+      class="inline-flex"
+      href="https://www.missionlane.com/generic-card-privacy"
+    >
+      Consumer Privacy Notice 
+      <i
+        class="far fa-arrow-right v-mid pl1 upswing-green"
+      />
+    </a>
+  </div>
+</DocumentFragment>
+`;

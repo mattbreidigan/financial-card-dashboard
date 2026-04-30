@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<BankCheck /> should have sane defaults 1`] = `
+<DocumentFragment>
+  <div
+    class="bank-check mb4 bg-mint-green-20"
+  >
+    <div
+      class="bank-check-fade"
+    />
+    <div
+      class="bank-check-boarders"
+    >
+      <div
+        class="bank-check-bank-name sans-serif ink"
+      >
+        Your Bank
+      </div>
+      <div
+        class="bank-check-line bank-check-routing-edit"
+      />
+      <div
+        class="bank-check-numbers ink-70"
+      >
+        <span
+          class="bank-check-routing ocra ink"
+        >
+          000000000
+        </span>
+        <span
+          class="bank-check-account-routing mh2 fs-hide ocra"
+        >
+          000000000
+        </span>
+        <span
+          class="bank-check-account ocra"
+        >
+          1234
+        </span>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

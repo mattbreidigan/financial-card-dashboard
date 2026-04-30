@@ -1,0 +1,26 @@
+@keyframes top-slide-in {
+  from {
+    top: -200px;
+  }
+  to {
+    top: 0;
+  }
+}
+
+@keyframes top-slide-out {
+  from {
+    top: 0;
+  }
+  to {
+    top: -200px;
+  }
+}
+
+.animate-top-in {
+  animation: top-slide-in 1s;
+}
+
+.animate-top-out {
+  animation: top-slide-out 1s;
+  animation-fill-mode: forwards;
+}
